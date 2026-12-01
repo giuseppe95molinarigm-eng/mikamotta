@@ -1,3 +1,16 @@
+# Copertina definitiva (1° dicembre 2026)
+
+- **Fronte:** usa la grafica completa arrivata dopo, con titolo e autrice già nell'immagine (`copertina/fronte_definitivo_originale.jpg`, 1250 × 2000 px).
+- **Adattamento:**
+  - l'immagine è allargata a tutta la larghezza del fronte, abbondanza compresa (6,125 in), quindi è alta 9,8 in;
+  - si tagliano 0,17 in in alto e 0,38 in in basso: solo cielo e pavimento, il testo resta intero.
+- **Distanze del testo dal taglio:** 0,2 in in alto, 0,22 in in basso, 0,25 in a destra, 0,43 in dalla piega del dorso. Il minimo KDP è 0,125 in.
+- **Risoluzione:** quella reale è circa 204 dpi. L'immagine è ingrandita a 300 dpi (`fronte_definitivo_300dpi.jpg`); in stampa resta un po' morbida.
+- **Retro e dorso:** rimangono quelli di prima, con gli accenti oro ripresi dal fronte.
+- **Kindle:** l'immagine originale è già in proporzione 1:1,6, quindi va bene così com'è per la copertina dell'ebook.
+
+---
+
 # Revisione del 1° dicembre 2026 (dopo la rilettura di 5 revisori)
 
 Questa sezione sostituisce le informazioni più vecchie qui sotto dove sono in conflitto.
