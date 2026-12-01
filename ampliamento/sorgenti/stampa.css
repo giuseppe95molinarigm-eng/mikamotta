@@ -83,3 +83,10 @@ figure.ill img { width: 100%; height: auto; display: block; }
 .sez.prologo { padding-top: 0.45in; }
 .sez.prologo .cap-titolo { margin-bottom: 0.3in; }
 .sez.prologo .poesia .strofa { margin-bottom: 7pt; line-height: 1.34; }
+
+/* revisione dicembre: sillabazione più prudente, nomi propri mai spezzati */
+p { hyphenate-limit-chars: 6 3 3; }
+.nh { hyphens: manual; -webkit-hyphens: manual; }
+.sez.prefazione { page: front; }
+.sez.prefazione p { text-align: left; }
+[id^="interludio"] p { text-align: left; }

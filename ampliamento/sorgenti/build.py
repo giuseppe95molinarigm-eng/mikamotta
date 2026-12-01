@@ -77,6 +77,15 @@ def parse():
     return sezioni
 
 # ---------------------------------------------------------------- inline
+NOMI = ['Elsa Faccioli', 'Faccioli', 'Eleonora', 'Gabriele', 'Crudelia', 'Antonia', 'Michele', 'Anderson', 'Pellegrini',
+        'Benedetta', 'Antonioni', 'Lorenzo', 'Veronesi', 'Tordiglione', 'Valdagni', 'Regaud', 'Béclère', 'Fletcher', 'Baumann',
+        'McDonald', 'Jaffray', 'Nguyen', 'Seregni', 'Lenzi', 'Rosaria', 'Nightingale', 'Joliot-Curie']
+def nosill(t):
+    t = re.sub(r'(?<![\w<])(\w+’\w+)', r'<span class="nh">\1</span>', t)
+    for n in NOMI:
+        t = re.sub(r'(?<![\w>])%s(?!\w)' % re.escape(n), '<span class="nh">%s</span>' % n, t)
+    return t
+
 def inline_html(t):
     t = html.escape(t, quote=False)
     for s in ITALICI:
@@ -98,7 +107,7 @@ def blocks_html(s, for_epub=False):
         t = b['t']
         if t == 'p':
             cls = ' class="first"' if first else ''
-            out.append('<p%s>%s</p>' % (cls, inline_html(b['text'])))
+            out.append('<p%s>%s</p>' % (cls, inline_html(b['text']) if for_epub else nosill(inline_html(b['text']))))
             first = False
         elif t == 'poesia':
             stanzas, st = [], []
@@ -127,7 +136,7 @@ def blocks_html(s, for_epub=False):
         elif t == 'firma':
             out.append('<p class="firma">%s</p>' % inline_html(b['text'])); first = True
         elif t == 'img':
-            src = ('img/' if for_epub else '../img/') + b['file']
+            src = ('img/' if for_epub else '../img_bn/') + b['file']
             out.append('<figure class="ill" style="width:%.2fin"><img src="%s" alt=""/></figure>' % (b['w'], src) if not for_epub
                        else '<figure class="ill"><img src="%s" alt="Illustrazione"/></figure>' % src)
             first = True
@@ -160,7 +169,7 @@ def toc_entries(sez):
         elif s['kind'] == 'prologo':
             ent.append((sec_id(s), 'Prologo', 'cap'))
         elif s['kind'] == 'prefazione':
-            ent.append((sec_id(s), 'Prefazione', 'cap'))
+            ent.append((sec_id(s), s['title'], 'cap'))
         else:
             ent.append((sec_id(s), s['title'], 'ins' if s['kind'] == 'inserto' else 'cap'))
     return ent
@@ -184,14 +193,12 @@ def build_print(sez):
   <p class="disc">{DISCLAIMER}</p>
 </section>
 <section class="front dedica">
-  <p>A mia madre, Elsa,<br/>che mi ha prestato il nome.</p>
+  <p>A mia madre, Elsa.</p>
   <p>E a chi continua a curare<br/>anche quando nessuno guarda.</p>
 </section>'''
-    body = []
+    body = ['<section class="front indice" id="indice"><h1 class="nota-titolo">Indice</h1><ul class="toc">%s</ul></section>' % toc]
     for s in sez:
         body.append(section_html(s))
-        if s['kind'] == 'nota':
-            body.append('<section class="front indice" id="indice"><h1 class="nota-titolo">Indice</h1><ul class="toc">%s</ul></section>' % toc)
     doc = f'''<!doctype html><html lang="it"><head><meta charset="utf-8"/><title>{TITOLO}</title>
 <style>{PRINT_CSS}</style>
 <script>window.PagedConfig={{auto:true,after:function(){{window.__pagedDone=true;}}}};</script>

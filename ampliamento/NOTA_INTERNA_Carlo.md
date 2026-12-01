@@ -1,3 +1,73 @@
+# Revisione del 1° dicembre 2026 (dopo la rilettura di 5 revisori)
+
+Questa sezione sostituisce le informazioni più vecchie qui sotto dove sono in conflitto.
+
+**Testo**
+- **Errori di continuità corretti:**
+  - il biglietto del falegname;
+  - "rispose Clara" nel capitolo in prima persona;
+  - il signor Bruno, che nel cap. 7 ora è il signor Ercole;
+  - le spille della signora Ratti;
+  - "lunedì / giorno libero";
+  - la collegiale introdotta due volte;
+  - la sequenza della sera nel cap. 13;
+  - lo specializzando nel cap. 12, ora una specializzanda;
+  - la riunione del pomeriggio e il caffè "la mattina dopo";
+  - i berretti di lana in estate.
+- **Scene cliniche corrette:**
+  - Ferri: ora il paziente ha delegato per iscritto il figlio a ricevere le notizie, e l'esito degli esami è vago;
+  - Centratura: il pollice è un segnale concordato e la paziente lo riabbassa;
+  - "le radiazioni non sanno girare l'angolo", corretto;
+  - Zenone;
+  - Jaffray.
+- **Glossario:** GTV riscritta, Centratura allineata a Simulazione, voci con la G in ordine alfabetico.
+- **Passaggio di sottrazione sullo stile:** tolte le chiuse a effetto, i tic (due volte, piegato in quattro, come colleghi, resto giusto) e i "riconoscimenti" di troppo.
+- **Centratura divisa in due capitoli:** Centratura e Il primo giorno nel bunker.
+- **Tre capitoli brevi nuovi, nel tono ironico dell'originale:** Il turno macchine, Le tasche, La sedia.
+- **Nota dell'autrice unica e breve** (circa 145 parole) al posto di nota più prefazione: niente ospedale, niente prima edizione. La versione lunga è in `MESSAGGIO_per_Micaela.md`.
+- **Altri interventi:**
+  - riquadro ATTENZIONE allineato all'avvertenza ("personaggi immaginari");
+  - "collega ciellina" diventata "collega di turno";
+  - dedica ridotta ad "A mia madre, Elsa".
+- **Numeri:**
+  - parole aggiunte in totale: circa 8.720;
+  - **narrative, senza nota e glossario: circa 8.300**, sopra le 8.000 promesse;
+  - capitoli: 34.
+
+**Impaginazione**
+- **Interno:**
+  - 106 pagine, numero pari;
+  - testatina e numero di pagina tolti dalle pagine con sola illustrazione e dalla nota;
+  - sillabazione più prudente; nomi propri e parole con apostrofo non vengono spezzati;
+  - metadati: autrice Elsa Faccioli.
+- **Illustrazioni:**
+  - la stampa usa versioni in scala di grigi (`sorgenti/img_bn/`), con i mezzitoni un po' scuriti;
+  - le illustrazioni originali a colori restano per l'EPUB;
+  - le dimensioni di stampa sono ridotte per stare vicino ai 300 dpi.
+- **Copertina `copertina/La_Radioterapista_Invisibile_copertina_6x9_106pp.pdf`:**
+  - formato 12,4887 × 9,25 in, dorso 0,2387 in per **106 pagine su carta bianca**;
+  - titolo e autrice centrati sulla linea di taglio;
+  - dorso dello stesso colore del retro;
+  - testo del dorso a 8 pt;
+  - "spietato" sostituito con "tenero".
+  - Con la carta crema il dorso sarà 0,265 in: va rigenerata.
+- **Altri file:** Word ed EPUB rigenerati con lo pseudonimo. "Micaela Motta" non compare più in nessun file consegnabile; resta solo in `CONSEGNE_assistente.pdf`, che è interno.
+
+**Ancora aperto (domande in `MESSAGGIO_per_Micaela.md`)**
+- titolo;
+- versione della nota;
+- elementi che la rendono riconoscibile (calciatore, "Z come Zanardi", orari delle riunioni, SENOSALVO);
+- tratti dei colleghi e parere legale;
+- capitolo sulla primaria ed esito del concorso;
+- approvazione degli episodi nuovi;
+- errori clinici nell'originale (capp. 17–19 e altri);
+- carta bianca o crema;
+- Giunti e KDP Select;
+- immagine di copertina in alta risoluzione;
+- ISBN e colophon.
+
+---
+
 # Aggiornamento del 1° dicembre 2026: PDF di stampa definitivo
 
 Interno 6 × 9 rigenerato con le decisioni prese in chat dopo il 2 novembre:

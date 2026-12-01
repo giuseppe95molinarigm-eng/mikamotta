@@ -1,21 +1,13 @@
-@nota Nota dell’autrice
-~ Elsa Faccioli è il nome di una madre, portato in prestito da una figlia che fa la radioterapista. Lei lavora ogni giorno nei bunker di un grande ospedale italiano, dove combatte tumori e invisibilità. Questo libro è il suo atto di disobbedienza luminosa: un racconto ironico, fragile, autentico — come chi continua a curare anche quando nessuno guarda.
+@prefazione Nota dell’autrice
++ Questo libro porta in copertina un nome che non è il mio.
 
-@prefazione Prefazione
-+ Questo libro avrebbe dovuto avere il mio nome in copertina.
++ Avrei voluto firmarlo diversamente. Per ragioni legate al mio lavoro, che comprendo e rispetto, ho scelto di non farlo. Chi cura ha il dovere di proteggere prima di tutto le persone che incontra, e a volte un nome è di troppo.
 
-+ La prima versione, molto più breve, era uscita qualche anno fa firmata con un nome d’inchiostro. Allora mi sembrava una forma di pudore. Poi le pagine sono cresciute, i personaggi hanno preso spazio, e a un certo punto mi è sembrato giusto metterci la faccia: scrivere chiaramente chi sono, una radioterapista che racconta il proprio mestiere dall’interno.
++ Ho preso in prestito quello di mia madre, Elsa. È il mio modo di dirle grazie.
 
-+ Quando ho espresso questo desiderio nell’ospedale in cui lavoro, mi è stato chiesto di non farlo. Ci sono regole che riguardano chi lavora in una struttura pubblica e decide di parlare, anche solo attraverso un romanzo, del luogo in cui lavora. Esistono per buone ragioni: proteggere i pazienti, la loro riservatezza, i colleghi, il senso stesso di un’istituzione che deve restare al di sopra delle storie dei singoli. Non le ho discusse. Le ho capite, e le ho rispettate.
++ Del resto questo è un libro su una donna che lavora bene e non si vede. Sarebbe stato strano se la sua autrice, proprio adesso, si fosse fatta notare.
 
-+ Confesso che sul momento mi ha fatto sorridere, con un filo di amarezza, scoprire che la burocrazia di cui scherzo in tanti capitoli avesse deciso di firmare anche la copertina. Poi ho pensato che, in fondo, era la conclusione più coerente. Questo è un libro su una donna che lavora bene e non si vede. Sarebbe stato quasi contraddittorio se la sua autrice, proprio adesso, fosse diventata visibile.
-
-+ Così ho scelto un altro nome, e ho scelto quello di mia madre: Elsa Faccioli. Da lei ho imparato che il lavoro fatto bene non ha bisogno di applausi, che la gentilezza è una forma di precisione e che le persone si ascoltano fino in fondo, anche quando si ha fretta. Molto di quello che Clara fa nei suoi bunker, l’ho visto fare prima a lei, ogni giorno, a casa e nella vita. Firmare con il suo nome è il mio modo di dirle grazie.
-
-+ Clara Valli è un personaggio di fantasia, e lo sono i colleghi, i reparti e le riunioni che incontrerete. I pazienti di questo libro non esistono con questi nomi, queste età, queste storie. Esistono però, ogni giorno, le persone a cui si ispirano: chi entra nel bunker con le scarpe in mano, chi aspetta fuori con il cappotto sulle ginocchia, chi lavora dietro una porta pesante perché la luce arrivi esattamente dove deve arrivare.
-
-+ A loro è dedicato quello che segue. Il nome in copertina, questa volta, conta poco. Conta che qualcuno, leggendo, li veda.
-@firma Elsa Faccioli
++ Clara Valli non esiste. Non esistono i suoi colleghi, i suoi reparti, i suoi pazienti. Esiste il mestiere: le porte pesanti, le attese, le mani che tremano prima di firmare un consenso. A chi lo fa, e a chi lo attraversa, è dedicato quello che segue.
 
 @prologo Io non mi spiego più
 @poesia
@@ -74,8 +66,6 @@ Poi un giorno arrivò una paziente nuova. Si chiamava Eleonora, e aveva 39 anni.
 
 + “Non le dico di sì”, disse alla fine. “Le dico che guardo. Mi dia qualche giorno.”
 
-+ Eleonora la fissò come si fissa qualcuno che parla una lingua che si credeva estinta.
-
 + “È la prima volta che qualcuno non mi risponde subito”, disse.
 
 Clara la guardò in silenzio. Gli occhi della paziente erano pieni di fame di vita. Clara annuì. Poi scomparve, come sempre.
@@ -88,7 +78,7 @@ Per tre giorni e tre notti lavorò sola nella stanza delle pianificazioni. Spost
 
 E alla fine, creò un trattamento che sembrava impossibile: preciso come una lama, gentile come un gesto d’amore.
 
-+ La riunione collegiale si teneva il giovedì, in una sala con le sedie impilabili e un proiettore che ronzava come un frigorifero vecchio. Clara aveva preparato tutto: le immagini, le dosi, i margini, le alternative. Sei minuti, non uno di più. Li usò parlando a voce bassa, con le mani strette sotto il tavolo perché nessuno vedesse che tremavano.
++ Preparò tutto: le immagini, le dosi, i margini, le alternative. Sei minuti, non uno di più, in una sala con le sedie impilabili e un proiettore che ronzava come un frigorifero vecchio. Parlò a voce bassa, con le mani strette sotto il tavolo perché nessuno vedesse che tremavano.
 
 Quando lo portò in collegiale, gli altri risero.
 
@@ -96,7 +86,7 @@ Quando lo portò in collegiale, gli altri risero.
 
 “Lo farò io”, disse Clara.
 
-+ Non lo disse forte. Lo disse come si dice l’ora a chi la chiede per strada. Ma nella sala, per un attimo, smise di ronzare anche il proiettore.
++ Non lo disse forte. Lo disse come si dice l’ora a chi la chiede per strada.
 
 Il primario la fissò, come se vedesse il suo volto per la prima volta.
 
@@ -110,7 +100,7 @@ Silenzio.
 
 + “Hai detto il mio nome davanti a tutti”, rispose Clara. “È già tantissimo.”
 
-~ Il giorno della prima seduta, Eleonora entrò nel bunker con le scarpe in mano, come le avevano spiegato i tecnici. Prima di stendersi sul lettino si voltò e prese Clara per mano.
+~ Il giorno della prima seduta, Eleonora entrò nel bunker con le scarpe in mano. Prima di stendersi sul lettino si voltò e prese Clara per mano.
 
 “Lei esiste, vero? Non me la sto immaginando?”
 
@@ -126,9 +116,9 @@ La terapia andò avanti. Il tumore si ridusse. Il cuore restò intatto. Eleonora
 
 Clara era già uscita. Nessuno sapeva dove fosse andata.
 
-+ Lo scoprì la mattina dopo, aprendo il frigorifero della stanza medici. Sul ripiano più alto c’era una fetta di torta avvolta nella pellicola, con un post-it attaccato sopra. La calligrafia era della caposala: “Per la dottoressa che non c’era”.
++ Clara lo scoprì la mattina dopo, aprendo il frigorifero della stanza medici. Sul ripiano più alto c’era una fetta di torta avvolta nella pellicola, con un post-it attaccato sopra. La calligrafia era della caposala: “Per la dottoressa che non c’era”.
 
-+ Clara la mangiò in piedi, alle sette e cinquanta, davanti alla finestra. Era la torta più buona che avesse mai assaggiato. Non lo disse a nessuno.
++ Clara la mangiò in piedi, alle sette e cinquanta, davanti alla finestra. Non lo disse a nessuno.
 
 Da quel giorno, qualcuno iniziò a notarla: un collega che la salutava, un paziente che le scriveva una lettera. Qualcosa, piano piano, cambiò.
 
@@ -143,13 +133,13 @@ Lei si era fermata un istante sulla soglia, come se aspettasse il suo nome pronu
 
 “Quel camice ti fa sembrare una specializzanda” disse qualcuno senza voltarsi. Era il camice nuovo, bianco latte, ancora un po’ rigido. Lo aveva scelto di proposito. Non voleva più portare quello vecchio, quello con la toppa sul gomito destro e il nome quasi cancellato sul taschino.
 
-+ Non l’aveva buttato, però. Era rimasto appeso nell’armadietto, dietro la porta, con le tasche ancora piene: una penna senza tappo, un elastico per capelli, il foglietto di una paziente di tanti anni prima con scritto “grazie” in stampatello. Certi camici non si buttano. Si mettono a riposo.
++ Non l’aveva buttato, però. Era rimasto appeso nell’armadietto, dietro la porta, con le tasche ancora piene: una penna senza tappo, un elastico per capelli, il foglietto di un paziente di tanti anni prima con scritto “grazie” in stampatello. Certi camici non si buttano. Si mettono a riposo.
 
-+ Quel foglietto era la ragione per cui faceva questo lavoro. Glielo aveva dato un falegname di sessant’anni, al secondo anno di specializzazione, quando ancora non sapeva se sarebbe rimasta in radioterapia o se avrebbe cambiato strada. Lui aveva le mani piene di cicatrici e scriveva male, con fatica, premendo forte sulla penna. L’ultimo giorno di trattamento le aveva messo in mano quel pezzo di carta senza dire niente. Sopra c’era solo una parola, in stampatello: GRAZIE. E sotto, più piccolo: “Lei mi ha spiegato tutto, anche quando avevo paura di chiedere.”
++ Quel foglietto era la ragione per cui faceva questo lavoro. Glielo aveva dato un falegname di sessant’anni, al secondo anno di specializzazione, quando ancora non sapeva se sarebbe rimasta in radioterapia o se avrebbe cambiato strada. Lui aveva le mani piene di cicatrici e scriveva male, con fatica, premendo forte sulla penna. L’ultimo giorno di trattamento le aveva messo in mano quel pezzo di carta senza dire niente. Sopra c’era solo una parola, in stampatello: GRAZIE. E sotto, più piccolo, con la penna che aveva bucato la carta: “anche per le domande”.
 
 + Quella sera Clara aveva deciso che sarebbe rimasta. Non per le macchine, non per la fisica, anche se le piacevano. Per le domande che la gente ha paura di fare.
 
-+ Il foglietto era ancora lì, nel taschino con il nome sbiadito. Ogni tanto, quando la giornata era storta, apriva l’armadietto e lo toccava con due dita. Senza tirarlo fuori. Solo per sapere che c’era.
++ Il foglietto era ancora lì, nel taschino con il nome sbiadito. Nelle giornate storte, apriva l’armadietto e lo toccava con due dita, senza tirarlo fuori.
 
 “Meglio invisibile che prevedibile” pensò. Poi entrò, senza fare rumore, come l’aria condizionata.
 
@@ -225,8 +215,6 @@ La referente annuì e passò oltre.
 
 Nessuno la guardò. Nessuno la interruppe.
 
-+ Il foglio piegato in quattro restò sul tavolo, davanti a lei. Nessuno aveva chiesto se la signora Ines ballasse. Nessuno aveva chiesto niente della signora Ines.
-
 ~ Bonetti, il collega con cui divideva l’ufficio, che per tutta la riunione non aveva aperto bocca, si chinò verso di lei e le sussurrò: “Dovevi essere più assertiva.”
 
 Lei annuì.
@@ -237,15 +225,13 @@ Poi pensò: “La radioterapia è silenziosa, ma arriva dove serve. Anch’io.�
 
 + Il giovedì successivo la signora Ines tornò in ambulatorio, puntuale, con il cappotto buono e le scarpe basse. Clara le spiegò tutto quello che in riunione nessuno aveva ascoltato: le possibilità, i tempi, quello che si poteva sperare e quello che non si poteva promettere. Ines ascoltava con le mani sulla borsetta, annuendo ogni tanto.
 
-+ “E il sabato?”, chiese alla fine.
++ “E il sabato?” chiese alla fine.
 
 + “Il sabato è suo”, disse Clara. “Organizziamo tutto il resto intorno.”
 
 + Ines si alzò, si abbottonò il cappotto fino al collo e le strinse la mano con una forza inaspettata.
 
-+ “Allora va bene. Lei è la prima che me lo chiede, sa? Del ballo.”
-
-+ Clara non le disse che, in riunione, l’aveva scritto sul foglio piegato in quattro. Sottolineato due volte.
++ “Allora va bene”, disse. “Ma il valzer non glielo concedo, al chirurgo.”
 
 @capitolo Martedì senza ginecologia
 Il martedì era il giorno più lungo. Tre ore di discussioni sul carcinoma endometriale, linfonodi sentinella, PET discordanti e recidive silenziose.
@@ -256,7 +242,7 @@ Aveva preso ferie. Un piccolo gesto di disobbedienza, un regalo a sé stessa.
 
 Aveva spento la sveglia, bevuto il tè con calma, guardato le piante sul balcone che non aveva mai avuto tempo di rinvasare.
 
-Sapeva che la collega ciellina avrebbe preso il suo posto al tavolo delle decisioni. Che forse nessuno avrebbe notato la sua assenza.
+~ Sapeva che la collega di turno avrebbe preso il suo posto al tavolo delle decisioni. Che forse nessuno avrebbe notato la sua assenza.
 
 Ma nel suo telefono, due messaggi aspettavano.
 
@@ -295,15 +281,15 @@ Lei abbassò lo sguardo. Avrebbe voluto dirle che non si trattava di sveglia, ma
 
 Ma non disse niente.
 
-+ La Crudelia tappò il pennarello con un clic secco, come si chiude una discussione, e se ne andò lasciando dietro di sé una scia di profumo costoso e di cose non dette.
++ La Crudelia tappò il pennarello con un clic secco, come si chiude una discussione, e se ne andò.
 
-+ In sala d’attesa, mentre Clara passava, un signore con il berretto di lana si alzò a metà dalla sedia.
++ In sala d’attesa, mentre Clara passava, un signore con la coppola si alzò a metà dalla sedia.
 
 + “Dottoressa, oggi ci vede lei?”
 
-+ “Oggi no, signor Bruno. Oggi la vede una collega.”
++ “Oggi no, signor Ercole. Oggi la vede una collega.”
 
-+ Lui si rimise seduto piano. Non disse niente nemmeno lui. Ma si sistemò il berretto due volte, e Clara sapeva che cosa voleva dire.
++ Lui si rimise seduto piano. Non disse niente nemmeno lui. Ma si calcò la coppola sulla fronte, e Clara sapeva che cosa voleva dire.
 
 Tornò alla sua postazione.
 
@@ -354,7 +340,7 @@ La paziente si alzò. Le prese la mano.
 
 “Parlo come una che sa cosa si rischia a credere solo nella scienza.”
 
-@immagine ill-000.jpg 4.2
+@immagine ill-000.jpg 3.6
 
 @capitolo La minestra riscaldata
 Clara aveva ricevuto un messaggio.
@@ -392,7 +378,7 @@ Che sappia di birra e malinconia.
 
 Che ti faccia sentire, anche solo per un istante, invincibile.
 
-@immagine ill-001.jpg 2.6
+@immagine ill-001.jpg 2.0
 
 @inserto Bonus Track – La ricetta della Lanterna
 Ingredienti per una notte diversa:

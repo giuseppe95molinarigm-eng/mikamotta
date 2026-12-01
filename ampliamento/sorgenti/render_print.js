@@ -14,6 +14,15 @@ const { chromium } = require('playwright');
       }
     });
   });
+  await p.evaluate(() => {
+    // pagine con sola illustrazione: niente testatina e niente numero
+    document.querySelectorAll('.pagedjs_page').forEach(pg => {
+      const area = pg.querySelector('.pagedjs_page_content');
+      if (!area || !area.querySelector('figure.ill')) return;
+      const testo = [...area.querySelectorAll('p, h1, h3, li, .voce')].filter(e => !e.closest('figure') && e.textContent.trim());
+      if (testo.length === 0) pg.querySelectorAll('.pagedjs_margin-top, .pagedjs_margin-bottom').forEach(m => m.style.visibility = 'hidden');
+    });
+  });
   const n = await p.evaluate(() => document.querySelectorAll('.pagedjs_page').length);
   console.log('pagine', n);
   await p.pdf({ path: out, width: '6in', height: '9in', printBackground: true, preferCSSPageSize: true });

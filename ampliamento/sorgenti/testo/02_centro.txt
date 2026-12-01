@@ -41,29 +41,21 @@ Non rise per educazione. Rise perché l’aveva capita davvero.
 
 + “Quando mi sono rotto il crociato”, disse alla fine, “il fisioterapista mi ripeteva sempre una cosa: il dolore va ascoltato, non zittito. Voi fate così?”
 
-+ Clara rimase con il bicchiere a mezz’aria. Nessuno, in vent’anni di cene, le aveva mai fatto una domanda sul suo lavoro che non fosse: “Ma non è deprimente?”
++ Clara rimase con il bicchiere a mezz’aria. Nessuno, a una cena, le aveva mai fatto una domanda sul suo lavoro che non fosse: “Ma non è deprimente?”
 
 + “Sì”, disse. “Facciamo così. Quando ci riusciamo.”
 
-+ A fine serata la accompagnò alla macchina. Non le chiese il numero. Le aprì la portiera, aspettò che mettesse la cintura, e disse solo: “Guida piano. Illumini anche te stessa, ogni tanto.”
++ A fine serata la accompagnò alla macchina. Non le chiese il numero. Le aprì la portiera, aspettò che mettesse la cintura, e disse solo: “Guida piano.”
 
-+ Il numero glielo diede l’amica con troppi accenti, il giorno dopo. Lui scrisse la sera stessa. Un messaggio corto, senza punti esclamativi.
-
-+ Il primo appuntamento fu allo stadio. Non era un’idea romantica, ma era l’unico giorno libero di tutti e due: lui giocava, lei guardava. Le aveva lasciato un biglietto in tribuna centrale, fila dodici, posto undici.
++ Il primo appuntamento fu allo stadio. Non era un’idea romantica: era l’unico modo di vedersi quella domenica. Lui giocava, lei guardava. Le aveva lasciato un biglietto in tribuna centrale, fila dodici, posto undici.
 
 + Clara non capiva niente di calcio. Passò il primo tempo a cercare di distinguere il fuorigioco dalle proteste, e il secondo a osservare lui. Non segnò. Corse molto, sbagliò un passaggio facile, prese un cartellino giallo per un fallo che a lei sembrò un abbraccio un po’ troppo convinto. La squadra perse uno a zero.
 
 + Al fischio finale, mentre gli altri si avviavano verso gli spogliatoi a testa bassa, lui si fermò a centrocampo. Alzò gli occhi verso la tribuna. Cercò la fila dodici, il posto undici. Quando la trovò, alzò una mano.
 
-+ Ventimila persone, o forse solo duemila, Clara non sapeva calcolare la gente sugli spalti. Ma quel gesto era per lei. E tutti, per un secondo, si voltarono a guardare chi fosse la persona che il numero nove stava salutando dopo una sconfitta.
++ Clara non sapeva quanta gente ci fosse sugli spalti. Ma quel gesto era per lei.
 
-+ Clara non era abituata a essere guardata. Arrossì fino alla radice dei capelli. E, contro ogni sua abitudine, alzò la mano anche lei.
-
-+ Fuori dallo stadio, più tardi, lui si scusò per la partita.
-
-+ “Abbiamo perso.”
-
-+ “Io no”, disse Clara.
++ Clara non era abituata a essere salutata da lontano. Arrossì. E, contro ogni sua abitudine, alzò la mano anche lei.
 
 E allora Clara pensò che forse, stavolta, non era una minestra.
 
@@ -92,13 +84,13 @@ Lei parlava poco. Lui diceva cose tipo: “Quando torni a casa la luce cambia”
 
 La prima volta che era venuto a prenderla fuori dal reparto, tutti avevano fatto finta di non guardare.
 
-+ Era arrivato con venti minuti di anticipo e l’aveva aspettata al bar dell’ospedale. Il ragazzo della cassa l’aveva riconosciuto subito. Poi l’aveva riconosciuto la guardia giurata. Poi un tecnico di radiologia, due infermieri del pronto soccorso e un signore in pigiama con la flebo al seguito, che gli aveva chiesto un autografo sul tovagliolino.
++ Era arrivato con venti minuti di anticipo e l’aveva aspettata al bar dell’ospedale. Il ragazzo della cassa l’aveva riconosciuto subito, ma faceva finta di niente anche lui, e intanto asciugava lo stesso bicchiere da cinque minuti.
 
-+ Lui aveva firmato tutto, con pazienza. Poi aveva chiesto al ragazzo della cassa: “E la dottoressa Valli la conosci? Quella della radioterapia.”
++ Alla fine era stato lui a chiedere al ragazzo: “E la dottoressa Valli la conosci? Quella della radioterapia.”
 
 + Il ragazzo ci aveva pensato. “Quella che prende il tè verde alle sette e cinquanta? Non sapevo come si chiamasse.”
 
-+ “Ecco”, aveva detto lui. “Io sono famoso perché tiro un pallone. Lei cura la gente, e non sapete come si chiama. C’è qualcosa che non va, in questo bar.”
++ “Valli”, aveva detto lui. “Si chiama Valli. Segnatelo.”
 
 + Clara era arrivata in quel momento, con la borsa a tracolla e il badge ancora appeso al collo. Non aveva sentito niente. Aveva visto solo un capannello di persone e, in mezzo, lui che le sorrideva.
 
@@ -108,13 +100,11 @@ Lui invece le aveva preso la mano davanti a tutti e detto:
 
 ~ “Tu sei un miracolo che sa la fisica.”
 
-+ Da allora il ragazzo della cassa la salutava per nome. Tutte le mattine. “Buongiorno, dottoressa Valli. Tè verde?”
-
 + A casa, però, lui era un’altra persona. Le spallate restavano fuori dalla porta, insieme alle scarpe da ginnastica. Dentro abbassava la voce, come si fa in una stanza dove qualcuno sta riposando. Anche quando Clara non riposava affatto.
 
 + La specializzanda, intanto, aspettava ancora. Il sistema finalmente aveva caricato, e sullo schermo comparve il primo piano della giornata.
 
-+ “E com’è?”, insistette. “Stare con un calciatore.”
++ “E com’è?” insistette. “Stare con un calciatore.”
 
 + Clara ci pensò un momento, con le dita sospese sulla tastiera.
 
@@ -122,7 +112,7 @@ Lui invece le aveva preso la mano davanti a tutti e detto:
 
 + Poi cominciò a lavorare, e non ne parlarono più.
 
-@immagine ill-002.jpg 2.6
+@immagine ill-002.jpg 1.8
 
 @inserto Poesia di Clara e il Calciatore
 @poesia
@@ -258,11 +248,11 @@ E così fu. Ogni mattina, prima della terapia, Mario spiegava. Tre concetti in c
 
 + Il secondo giorno portò Petrarca. “Solo et pensoso i più deserti campi / vo mesurando a passi tardi et lenti.” Lo recitò a memoria, con gli occhi chiusi. “Lui misurava i campi. Io misuro il corridoio da qui al bunker. Trentotto passi. Ieri erano trentasei.”
 
-+ Il terzo giorno fu la volta di Zenone, di Achille e della tartaruga. “Achille non raggiungerà mai la tartaruga”, disse, “perché ogni volta che arriva dov’era lei, lei si è già spostata un pochino più avanti. Per duemila anni la gente ci ha creduto. Poi qualcuno ha dimostrato che si possono sommare infiniti pezzetti e ottenere un numero finito.” Guardò Clara con un lampo negli occhi. “Un po’ come le vostre frazioni, no? Tanti pezzetti piccoli, e alla fine il conto torna.”
++ Il terzo giorno fu la volta di Zenone, di Achille e della tartaruga. “Achille non raggiungerà mai la tartaruga”, disse, “perché ogni volta che arriva dov’era lei, lei si è già spostata un pochino più avanti. Per duemila anni nessuno è riuscito a spiegare bene dove fosse l’errore. Poi qualcuno ha dimostrato che si possono sommare infiniti pezzetti e ottenere un numero finito.” Guardò Clara con un lampo negli occhi. “Un po’ come le vostre frazioni, no? Tanti pezzetti piccoli, e alla fine il conto torna.”
 
-+ Clara non lo corresse. Il conto, per lui, non sarebbe tornato del tutto. Ma quella mattina, per cinque minuti, tornò per tutti e due.
++ Clara non lo corresse.
 
-+ Dalla seconda settimana i tecnici cominciarono ad arrivare qualche minuto prima. Poi arrivò anche uno specializzando, quello che passava dalla scala antincendio. Si sedeva sullo sgabello in fondo e non diceva niente. Ma prendeva appunti.
++ Dalla seconda settimana i tecnici cominciarono ad arrivare qualche minuto prima. Poi arrivò anche una specializzanda, una di quelle che passavano dalla scala antincendio. Si sedeva sullo sgabello in fondo e non diceva niente. Ma prendeva appunti.
 
 Quando morì, tre settimane dopo, aveva lasciato a Clara un foglio piegato con cura:
 
@@ -335,7 +325,7 @@ E lei rispondeva:
 
 “Tutte.”
 
-+ Quella sera lui non chiese altro. Mise sul fuoco l’acqua per il tè, le tolse la borsa dalla spalla come si toglie lo zaino a un bambino che torna da scuola, e si sedette accanto a lei senza accendere la luce grande. Clara gli raccontò di Mario solo più tardi, a letto, al buio. Lui ascoltò tutto. Poi le cercò la mano sotto le coperte e non la lasciò fino a quando lei non si fu addormentata.
++ Quella sera lui non chiese altro. Mise sul fuoco l’acqua per il tè, le tolse la borsa dalla spalla e si sedette accanto a lei senza accendere la luce grande. Di Mario, Clara gli raccontò solo più tardi.
 
 Poi si toglieva il camice della memoria, le scarpe della fatica e indossava il pigiama più morbido.
 
@@ -393,7 +383,7 @@ Non ci fu mai uno scontro diretto. Solo frasi sottili, battute a doppio taglio, 
 
 Clara però non rispondeva. E questo faceva impazzire l’ape regina più di tutto.
 
-+ L’armadietto con l’anta storta, intanto, era ancora il suo. Dopo tanti anni, Clara non aveva mai chiesto di cambiarlo.
++ L’armadietto con l’anta storta, intanto, era ancora il suo. Clara non aveva mai chiesto di cambiarlo.
 
 Ma c’è una verità che le api regine dimenticano: anche nei favi più antichi, a volte nasce un’ape nuova.
 
@@ -542,13 +532,13 @@ Mi ascoltò con attenzione. Fece una domanda sulla probabilità di risposta comp
 
 + “Non lo sappiamo se andrà tutto bene”, dissi piano. “Lui forse non lo sa. Sua moglie sì. E adesso sa anche che tu glielo hai promesso.”
 
-+ Gabriele rimase in silenzio. Arrossì fino alle orecchie.
++ Gabriele rimase in silenzio. Arrossì.
 
 + “E cosa dovevo dire?”
 
 + “Quello che è vero. Che noi ci siamo. Che lo seguiremo. Che se qualcosa cambia, glielo diremo. Le promesse le lasciamo ai politici e ai calciatori.”
 
-+ Lui aprì la Moleskine e scrisse qualcosa. Non gli chiesi cosa. Ma vidi che lo sottolineava due volte.
++ Lui aprì la Moleskine e scrisse qualcosa. Non gli chiesi cosa. Ma vidi che lo sottolineava.
 
 Alla fine della mattina, gli consegnai una stampa del DVH.
 
@@ -613,7 +603,7 @@ La signora Ratti mi guardò negli occhi, poi aprì la scatola e mi porse un picc
 
 + “Collezione?”
 
-+ “Ne ho centodiciotto. Mio marito me ne regalava una a ogni anniversario. Quando è morto ho continuato a comprarle io, una per ogni persona che mi fa un favore senza che glielo chieda. Poi gliele regalo. Ne restano centodiciotto perché le altre sono in giro per la città, sui cappotti di gente che non sa nemmeno più chi gliel’ha data.”
++ “Mio marito me ne regalava una a ogni anniversario. Quando è morto ho continuato a comprarle io, una per ogni persona che mi fa un favore senza che glielo chieda. Poi gliele regalo. A casa ne ho ancora centodiciotto. Le altre sono in giro per la città, sui cappotti di gente che non sa nemmeno più chi gliel’ha data.”
 
 Sorrisi, ma restai in silenzio.
 
@@ -651,7 +641,7 @@ Gabriele mi guardò.
 
 + “Dovremmo dare a tutti un foglio così”, disse. “Prima della visita. Per scriverci le domande.”
 
-+ “Ce l’hanno già”, rispose Clara. “Ce l’hanno in testa. Il nostro lavoro è dargli il tempo di tirarlo fuori.”
++ “Ce l’hanno già”, risposi. “In testa. Basta aspettare.”
 
 @inserto Bonus Track – Il significato della Margherita
 La margherita comune, conosciuta scientificamente come Leucanthemum vulgare, è una pianta erbacea perenne della famiglia delle Asteraceae, molto diffusa nei prati e nei campi italiani. Il suo nome botanico deriva dal greco: leukos significa “bianco” e anthemon vuol dire “fiore”, in chiaro riferimento ai suoi petali candidi.

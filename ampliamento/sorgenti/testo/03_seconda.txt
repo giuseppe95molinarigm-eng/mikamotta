@@ -9,7 +9,7 @@ Niente smile, niente firma. Solo un messaggio asciutto, inconfondibile.
 
 Gabriele arrivò alle 8:26, con lo zaino e la Moleskine. Si sedette nella prima stanza libera, sistemando i fogli in ordine maniacale, come per farsi coraggio. Aveva quella strana energia dei giorni importanti: non euforia, ma presenza vigile.
 
-+ Rilesse il biglietto. Poi aprì la Moleskine alla pagina di qualche giorno prima, quella con la frase sottolineata due volte: “Non promettere. Dire quello che è vero.” Sotto, quella mattina, aggiunse: “Lasciare parlare.” E rimase un momento a guardare le due righe, una sopra l’altra, come due pezzi dello stesso ragionamento.
++ Rilesse il biglietto. Poi aprì la Moleskine alla pagina di qualche giorno prima, quella con la frase sottolineata: “Non promettere. Dire quello che è vero.” Sotto, quella mattina, aggiunse: “Lasciare parlare.” E rimase un momento a guardare le due righe, una sopra l’altra, come due pezzi dello stesso ragionamento.
 
 Alle 8:40 entrò la prima paziente: una donna minuta, 63 anni, con un viso scavato dalla chemio e uno sguardo vigile come un falco.
 
@@ -61,6 +61,39 @@ Niente emoji. Ma bastava.
 
 Perché per la prima volta, si sentì parte del reparto. Non come un ospite. Ma come uno che può restare.
 
+@capitolo Il turno macchine
++ Lunedì, finalmente, il turno macchine toccava a lei. Nessuno se l’era preso col pennarello. Clara ripassò davanti alla bacheca, per sicurezza, e poi si vergognò un po’ di averlo fatto.
+
++ Il turno macchine funziona così: i pazienti in trattamento passano dall’ambulatorio prima o dopo la seduta, uno dopo l’altro, e chiedono. Non le cose che chiedono alla prima visita, quelle grandi, con le parole difficili. Chiedono le cose piccole. Quelle che vengono in mente alle tre di notte o sotto la doccia.
+
++ “Dottoressa, posso andare al mare?”
+
++ “Al mare sì. Al sole, sulla pelle trattata, no. Ombrellone e maglietta.”
+
++ “E il vino?”
+
++ “Un bicchiere a cena. Non la bottiglia.”
+
++ “Posso tenere in braccio mio nipote? Non è che gli passo qualcosa?”
+
++ “Lei non è radioattivo, signore. Il nipote lo tenga in braccio quanto vuole. Anzi, di più.”
+
++ “La crema che mi ha dato la farmacista va bene? Costa trentaquattro euro.”
+
++ “Va bene anche quella da quattro. Mi faccia vedere la pelle.”
+
++ “Il cane dorme nel letto con me. Devo mandarlo fuori?”
+
++ “Il cane resta dov’è.”
+
++ Una signora con il cappotto rosso entrò, si sedette, aprì la bocca e la richiuse. Poi disse che non aveva domande. Che era passata solo per salutare. Clara le chiese come dormiva, e la signora cominciò a piangere, piano, senza fare rumore, come si piange in un posto pubblico. Non aveva domande. Aveva paura. Si fermò venti minuti.
+
++ Fuori, la fila si allungava. Qualcuno guardò l’orologio. Clara lo sapeva, e non si alzò.
+
++ Alle due, l’ultimo paziente le chiese se poteva tornare a giocare a bocce. Clara disse di sì. Lui disse che allora la invitava alla gara di settembre, così vedeva che tiro aveva. Lei promise che ci avrebbe pensato. Sapevano tutti e due che non ci sarebbe andata.
+
++ Quando chiuse l’ambulatorio, aveva saltato il pranzo e aveva un mal di testa che partiva dalla nuca. Era stata una bella giornata.
+
 @capitolo Martedì con ginecologia
 + Il martedì successivo, il gruppo di ginecologia oncologica si riunì alle due e mezza, nella sala al piano terra con le finestre che davano sul parcheggio delle ambulanze.
 
@@ -70,13 +103,13 @@ Perché per la prima volta, si sentì parte del reparto. Non come un ospite. Ma 
 
 + Non era superstizione. O forse sì, un pochino.
 
-+ La sera prima era rimasta fino alle otto a preparare la presentazione. Gabriele si era offerto di aiutarla. Aveva scelto le immagini migliori, sistemato le misure, controllato due volte i dati della RM. Poi, mentre lei rileggeva, le aveva chiesto se domani poteva venire anche lui.
++ La sera prima era rimasta fino alle otto a preparare la presentazione. Gabriele si era offerto di aiutarla. Aveva scelto le immagini migliori, sistemato le misure, ricontrollato i dati della RM. Poi, mentre lei rileggeva, le aveva chiesto se domani poteva venire anche lui.
 
 + “Per imparare come si presenta un caso?”
 
 + “No”, aveva risposto Gabriele, arrossendo appena. “Per vedere se stavolta la fanno parlare.”
 
-+ Clara non aveva risposto. Ma la mattina dopo, sul tavolo della riunione, accanto al suo portatile, c’era un caffè della macchinetta ancora caldo. E in fondo alla sala, sullo sgabello vicino alla porta, c’era Gabriele con la sua Moleskine.
++ Clara non aveva risposto. Ma quando entrò in sala, accanto al suo portatile c’era un caffè della macchinetta ancora caldo. E in fondo alla sala, sullo sgabello vicino alla porta, c’era Gabriele con la sua Moleskine.
 
 + La sala si riempì in fretta. La ginecologa chirurga, con il camice verde e la cuffia ancora in tasca, appena uscita dalla sala operatoria. L’oncologo medico, con il telefono che vibrava ogni due minuti. La radiologa, con gli occhiali sulla punta del naso. Due specializzande, la psicologa, l’infermiera che teneva il verbale. E per ultima, con dieci minuti di ritardo e la giacca sulle spalle come un mantello, Crudelia.
 
@@ -92,7 +125,7 @@ Perché per la prima volta, si sentì parte del reparto. Non come un ospite. Ma 
 
 + Era arrivata a metà quando Crudelia sollevò la penna, come si alza la paletta a un’asta.
 
-+ “Scusa, Valli, facciamo prima. Ottantasei anni, comorbidità importanti. Cinque frazioni e via. Non serve tutta questa anamnesi.”
++ “Scusa, Valli, facciamo prima. Ottantasei anni, comorbidità importanti. Schema breve e decidiamo adesso. Non serve tutta questa anamnesi.”
 
 + Nella sala calò quel silenzio particolare che segue le frasi di Crudelia: metà imbarazzo, metà sollievo di non essere stati presi di mira. Una specializzanda abbassò gli occhi sul telefono. L’oncologo approfittò per rispondere a un messaggio.
 
@@ -112,21 +145,15 @@ Perché per la prima volta, si sentì parte del reparto. Non come un ospite. Ma 
 
 + La radiologa annuì. La psicologa scrisse qualcosa sul suo quaderno. L’oncologo, per la prima volta da quando era entrato, mise il telefono a faccia in giù sul tavolo.
 
-+ La discussione durò ancora un quarto d’ora. Alla fine il gruppo approvò un trattamento radiante, con lo schema da definire dopo la valutazione geriatrica, e un percorso di supporto per gli spostamenti. Una decisione condivisa. Nessuna promessa. Ma un piano.
++ La discussione durò ancora un quarto d’ora. Alla fine il gruppo approvò un trattamento radiante, con lo schema da definire dopo la valutazione geriatrica, e un percorso di supporto per gli spostamenti.
 
 + “Comunque l’avevo detto io che serviva la radioterapia”, disse Crudelia, alzandosi. “Bastava dirlo prima.”
 
 + “Sì”, rispose Clara. E le sorrise.
 
-+ Non era una resa. Era che, quel giorno, non le importava di chi avesse avuto l’idea. Le importava che la signora Ratti potesse continuare a prendere l’autobus.
++ Quel giorno non le importava di chi avesse avuto l’idea. Le importava l’autobus.
 
 + L’infermiera del verbale fece girare il foglio per le firme. Clara firmò per prima, con la sua calligrafia piccola e ordinata. Sotto, un attimo dopo, arrivò il pennarello nero di Crudelia, con il suo ricciolo da unicorno impiccato.
-
-+ Ma stavolta il nome di Clara stava sopra.
-
-+ E si leggeva benissimo.
-
-+ Uscendo, Gabriele le passò accanto e disse soltanto, a mezza voce: “Annotato.” Poi sparì verso gli ambulatori, con la Moleskine sotto il braccio.
 
 + Alle cinque, Clara chiamò la signora Ratti. Il telefono squillò a lungo, otto, nove volte. Clara stava per riattaccare quando dall’altra parte arrivò una voce un po’ affannata.
 
@@ -161,7 +188,7 @@ Il corridoio era vuoto, il rumore delle stampanti cessato, persino la voce della
 
 Non aveva fame. Non aveva neanche sonno. Aveva solo bisogno di sedersi.
 
-+ Nella tasca dei pantaloni aveva un post-it giallo, piegato in due. Sopra c’era scritto un nome e un numero di telefono: il figlio del signor Ferri. Doveva chiamarlo alle tre. La PET non era andata come speravano, e lei aveva già scritto la frase con cui avrebbe cominciato. L’aveva riscritta quattro volte. Nessuna delle quattro andava bene.
++ Nella tasca dei pantaloni aveva un post-it giallo, piegato in due. Sopra c’erano un nome e un numero di telefono: il figlio del signor Ferri. Era stato il signor Ferri a chiederlo, firmando il modulo della delega con la sua grafia storta: “Le cose ditele prima a mio figlio. Lui sa come dirle a me.” Doveva chiamarlo alle tre. Gli esami andavano discussi, e non erano buone notizie. Lei aveva già scritto la frase con cui avrebbe cominciato. L’aveva riscritta quattro volte. Nessuna delle quattro andava bene.
 
 Entrò nella sala d’attesa grande, quella dove ogni giorno le persone cercano aria in apnea. Si accomodò su una delle sedie grigie vicino alla finestra. La luce era fioca, il neon spento. Dalla vetrata si vedeva solo il cielo opaco e la sagoma di un albero, che non sembrava sapere se era ancora primavera o già stanco.
 
@@ -188,8 +215,6 @@ E pensava, naturalmente, anche a Crudelia, che quella mattina aveva corretto una
 + Clara alzò i piedi. Nadia passò il mocio sotto la sedia, con due colpi precisi. Poi frugò nella tasca del grembiule, tirò fuori una caramella alla menta e gliela mise in mano, sopra il segno della spilla.
 
 + Non chiese niente. Non disse niente. Spinse il carrello verso la porta e sparì.
-
-+ Fu la cosa più gentile che le capitò in tutta la giornata.
 
 Clara si alzò e prese uno dei fogli informativi dalla bacheca.
 
@@ -227,11 +252,11 @@ Ma lei, per qualche minuto, lo lasciò suonare tutto.
 
 + “Sì. Sì, buongiorno. Mi dica.”
 
-+ Clara non usò nessuna delle quattro frasi. Disse le cose come stavano, lentamente, lasciando spazio tra una e l’altra. Che l’esame non era andato come speravano. Che questo non voleva dire che non ci fosse più niente da fare, ma che bisognava cambiare strada. Che lunedì ne avrebbero parlato insieme, lui, suo padre e lei, con le immagini davanti, e tutto il tempo necessario.
++ Clara non usò nessuna delle quattro frasi. Disse le cose come stavano, lentamente, lasciando spazio tra una e l’altra. Che gli esami non erano quelli che speravano. Che questo non voleva dire che non ci fosse più niente da fare, ma che bisognava pensare a una strada diversa. Che lunedì ne avrebbero parlato insieme, lui, suo padre e lei, con le immagini davanti, e tutto il tempo necessario.
 
 + Dall’altra parte, per un po’, ci fu solo un respiro. Poi una domanda piccola, quasi da bambino.
 
-+ “Glielo dico io, al papà? O è meglio se aspetto lunedì?”
++ “Glielo dico io, al papà, stasera? O è meglio se aspettiamo lunedì?”
 
 + Clara chiuse gli occhi. Non c’era un protocollo, per questo.
 
@@ -310,6 +335,45 @@ E poi, chiudendo il cassetto, pensò che certe frasi non guariscono il corpo.
 
 Ma forse… rimettono insieme l’anima.
 
+@capitolo Le tasche
++ La lavatrice, a casa loro, la faceva lui. Era un accordo mai discusso, nato così, una sera qualunque, come nascono le regole migliori.
+
++ Prima di caricare, però, svuotava le tasche. Tutte. Lo aveva imparato dopo il disastro della penna stilografica di Clara, che aveva tinto di blu tre magliette della squadra e un accappatoio.
+
++ Quella sera, sul piano della lavatrice, mise in fila quello che aveva trovato nei pantaloni di lei.
+
++ Un post-it giallo, piegato in due, con un numero di telefono quasi cancellato.
+
++ La carta di una caramella alla menta.
+
++ Un elastico per capelli. Un altro elastico per capelli. Un tappo di penna senza la penna.
+
++ Uno scontrino del bar dell’ospedale: un tè verde, un euro e venti.
+
++ Un foglietto con scritto, nella calligrafia piccola di Clara: “lunedì, con le immagini, tutto il tempo che serve”.
+
++ La guardò dalla porta del bagno. Lei era sul divano, con le gambe raccolte e la televisione accesa su un programma che non stava guardando. Come sua madre il mercoledì, pensò lui. Ma non glielo disse, perché ci teneva alla pelle.
+
++ “Ti tengo queste cose?” chiese, alzando il post-it.
+
++ Clara lo guardò. Ci mise un po’ a capire che cosa fosse.
+
++ “Il post-it buttalo. La carta della caramella no.”
+
++ “La carta della caramella?”
+
++ “Me l’ha data Nadia. Quella delle pulizie.”
+
++ Lui non fece domande. Lisciò la carta della caramella con il pollice, come si liscia una banconota, e la appoggiò sulla mensola dell’ingresso, accanto alle chiavi. Il resto finì nel cestino.
+
++ Poi caricò la lavatrice, scelse il programma a quaranta gradi, e venne a sedersi accanto a lei. Non le chiese com’era andata. Le tolse le scarpe, una alla volta, e gliele mise vicino al divano, in ordine, con le punte allineate.
+
++ Clara rise. Era la prima volta che rideva, quel giorno.
+
++ “Che fai?”
+
++ “Il magazziniere”, disse lui. “Qualcuno deve pur tenere in ordine la roba della dottoressa.”
+
 @capitolo Sala d’attesa, ore 8:10
 + Laura aveva litigato con il capo reparto per avere quella mattina libera.
 
@@ -319,15 +383,13 @@ Ma forse… rimettono insieme l’anima.
 
 + Alle 8:10 era seduta in sala d’attesa, al terzo piano sotterraneo, accanto a sua madre e alla scatola di latta.
 
-+ La sala era piena. Laura non se l’aspettava. Aveva immaginato un posto silenzioso, quasi vuoto, con poche persone malate e tristi. Invece c’era gente dappertutto, e quasi nessuno sembrava malato. C’era un signore con il berretto di lana che faceva il cruciverba a penna, senza cancellature. C’era una coppia di sposi anziani che si passavano un sacchetto di biscotti secchi senza guardarsi, con gesti di cinquant’anni di pratica. C’era un ragazzo con le cuffie e una felpa della squadra di basket. C’era una donna elegante, con un cappello di lana color prugna, che parlava al telefono di un preventivo per il tetto.
++ La sala era piena. Laura non se l’aspettava. Aveva immaginato un posto silenzioso, quasi vuoto, con poche persone malate e tristi. Invece c’era gente dappertutto, e quasi nessuno sembrava malato. C’era un signore con un berretto di tela che faceva il cruciverba a penna, senza cancellature. C’era una coppia di sposi anziani che si passavano un sacchetto di biscotti secchi senza guardarsi, con gesti di cinquant’anni di pratica. C’era un ragazzo con le cuffie e una felpa della squadra di basket. C’era una donna elegante, con un cappellino di paglia color prugna, che parlava al telefono di un preventivo per il tetto.
 
 + Sopra la porta grande c’era un monitor con dei numeri, come al banco dei salumi. Ogni tanto un numero cambiava, una porta si apriva e una voce chiamava un nome. Allora qualcuno si alzava, salutava gli altri con un cenno — “a domani” — e spariva dentro il corridoio.
 
-+ A domani. Lo dicevano tutti. Come colleghi d’ufficio.
-
 + Sua madre li conosceva già. Era venuta per la TC di centraggio e per il colloquio, la settimana prima. Da sola, con l’autobus. Laura l’aveva saputo solo la sera, a cena, quando sua madre glielo aveva raccontato come si racconta di essere andati alla posta.
 
-+ “Quello è il signor Bruno”, sussurrò adesso, indicando l’uomo del cruciverba. “Viene tutti i giorni da tre settimane. Quella con il cappello viola è un’avvocata. I due vecchietti festeggiano le nozze d’oro a dicembre. Il ragazzo non parla, ma ieri mi ha tenuto la porta.”
++ “Quello è il signor Bruno”, sussurrò adesso, indicando l’uomo del cruciverba. “Viene tutti i giorni e non sbaglia mai una parola. Quella con il cappellino è un’avvocata. I due vecchietti festeggiano le nozze d’oro a dicembre. Il ragazzo non parla, ma ieri mi ha tenuto la porta.”
 
 + Laura guardò sua madre. Con il foulard beige a fiori, la borsetta stretta in grembo, la scatola di latta sulle ginocchia. Sembrava a suo agio. Sembrava, quasi, a una festa.
 
@@ -351,7 +413,7 @@ Ma forse… rimettono insieme l’anima.
 
 + Fu allora che la vide. Appuntata sul camice, all’altezza del cuore, un po’ storta, c’era una spilla dorata a forma di margherita.
 
-+ La riconobbe subito. L’aveva vista per anni nella scatola delle spille della mamma, sul comò, tra la margherita e la rondine e il quadrifoglio con lo smalto verde scrostato. Era la sua preferita. Quella che papà le aveva regalato per le nozze d’argento.
++ La riconobbe subito. L’aveva vista per anni nella scatola delle spille della mamma, sul comò, accanto alla rondine e al quadrifoglio con lo smalto verde scrostato. Era quella che papà le aveva regalato per le nozze d’argento. Le altre la mamma le regalava. Quella no. Quella non l’aveva mai data a nessuno.
 
 + Sua madre seguì il suo sguardo e annuì, con la soddisfazione di chi ha avuto ragione.
 
@@ -367,7 +429,7 @@ Ma forse… rimettono insieme l’anima.
 
 + “Va bene anche così”, disse la dottoressa. “Se ha domande, mi trova qui. Anche quelle che le sembrano stupide.”
 
-+ Poi tornò nel corridoio e sparì, così come era arrivata. Nessuno, in sala, alzò la testa.
++ Poi tornò nel corridoio e sparì, così come era arrivata.
 
 + Alle 8:40 il monitor cambiò numero. Una voce chiamò: “Ratti Benedetta.”
 
@@ -388,8 +450,6 @@ Ma forse… rimettono insieme l’anima.
 + Poi spense il telefono e si mise ad aspettare, come tutti gli altri. Il signor Bruno, dall’altra parte della sala, alzò gli occhi dal cruciverba e le fece un cenno con la testa.
 
 + Laura glielo restituì.
-
-+ Come si fa tra colleghi.
 
 @capitolo Crudelia e lo psicologo
 Fu costretta ad andarci, dallo psicologo.
@@ -476,6 +536,37 @@ Aveva appena assistito a un evento tanto raro quanto pericoloso: Crudelia stava 
 
 E, per la prima volta, sembrava quasi umana.
 
+@capitolo La sedia
++ La sedia di Clara si era rotta un martedì di febbraio. Non del tutto: si abbassava da sola, piano, mentre lei lavorava. Cominciava la mattina all’altezza giusta e a mezzogiorno Clara guardava il monitor dal basso, come una bambina al cinema in prima fila.
+
++ Antonia, passando, disse che bisognava aprire una richiesta.
+
++ La richiesta si apriva sul portale. Il portale chiedeva la password. La password era scaduta. Per rinnovare la password serviva aprire una richiesta.
+
++ Clara chiamò l’assistenza informatica. Rispose una voce registrata che la ringraziava per la pazienza e le diceva che la sua chiamata era importante. Lo era talmente che nessuno rispose per ventisei minuti.
+
++ Alla fine la richiesta partì. Codice 004817. Oggetto: sedia. Descrizione: si abbassa.
+
++ Dopo una settimana arrivò una mail. L’Ufficio Tecnico comunicava che la sedia non era di sua competenza, ma dell’Economato. Dopo un’altra settimana l’Economato comunicava che la sedia, essendo un arredo e non un’attrezzatura, era di competenza dell’Ufficio Tecnico. In copia, per conoscenza, c’era la Direzione. Nessuno spiegava che cosa la Direzione dovesse conoscere.
+
++ Intanto Clara aveva imparato a tirare su la leva ogni quaranta minuti, senza guardare. Lo faceva anche durante le telefonate, anche quando spiegava una dose. Gabriele la osservò per una mattina intera e poi le chiese se fosse un esercizio di rilassamento.
+
++ A marzo arrivò un tecnico con la cassetta degli attrezzi. Guardò la sedia, la girò, la scosse.
+
++ “Questa è da cambiare”, disse.
+
++ “Lo so.”
+
++ “Bisogna aprire una richiesta.”
+
++ Ad aprile, una mattina, Clara trovò sulla sua sedia un cuscino. Uno di quelli da stadio, rigidi, di gommapiuma, con i colori di una squadra di calcio. Sopra c’era un biglietto senza firma: “Così almeno da lì sotto vedi la partita.”
+
++ Lo usò fino all’estate. Funzionava benissimo.
+
++ La sedia nuova arrivò a settembre. Era identica a quella vecchia. Dopo tre settimane, un martedì, cominciò ad abbassarsi.
+
++ Clara non aprì nessuna richiesta. Tirò fuori il cuscino dall’armadietto con l’anta storta e ce lo rimise sopra.
+
 @capitolo Il domatore di fotoni
 Clara lo osservava dalla vetrata del TPS mentre rideva con la fisica nuova, quella con la maglietta rosa pastello piena di chiodini fluo, i calzoncini corti e lo zainetto di Hello Kitty appeso alla sedia.
 
@@ -537,7 +628,7 @@ Era bravo. Anche quando svicolava, lo faceva con grazia.
 
 ~ Quella sera, davanti allo specchio del bagno, Clara si chiese se non fosse il caso di imparare da lui.
 
-~ Si guardò a lungo. Poi scosse la testa: lei non era proprio capace di mentire!
+~ Si guardò a lungo. Poi scosse la testa. Lei non era capace di mentire.
 
 ~ Si lavò la faccia, si rimise il camice e tornò alla console.
 
