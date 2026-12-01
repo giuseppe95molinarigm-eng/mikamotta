@@ -12,6 +12,14 @@ Interno 6 × 9 rigenerato con le decisioni prese in chat dopo il 2 novembre:
 Il Word e l'EPUB in questa cartella sono **ancora quelli del 2 novembre** (firmati Micaela Motta): vanno rigenerati prima di usarli.
 La voce "Z come Zanardi" del glossario è rimasta invariata.
 
+**Copertina cartacea** (`copertina/La_Radioterapista_Invisibile_copertina_6x9_104pp.pdf`):
+
+- Avvolgente (retro, dorso e fronte) con l'immagine che Micaela ha mandato il 1° novembre.
+- Misure: 12,4842 × 9,25 in, con abbondanza di 0,125 in. Dorso di 0,2342 in, valido per **104 pagine su carta bianca**.
+- Se si sceglie la carta crema, o se cambia il numero di pagine, il dorso va ricalcolato in `copertina.html` e la copertina rigenerata con `node render.js`.
+- L'immagine originale è di 1024 × 1536 px, cioè circa 166 dpi a tutta pagina. Per arrivare a 300 dpi è stata ingrandita.
+- L'angolo in basso a destra del retro è lasciato libero per il codice a barre di KDP.
+
 ---
 
 # La Radioterapista Invisibile: ampliamento consegnato
