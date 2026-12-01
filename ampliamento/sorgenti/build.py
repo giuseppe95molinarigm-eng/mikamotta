@@ -8,8 +8,8 @@ OUT = os.path.join(BASE, 'out')
 os.makedirs(OUT, exist_ok=True)
 
 TITOLO = 'La Radioterapista Invisibile'
-SOTTOTITOLO = 'Appunti clinici e emozionali da un bunker'
-AUTRICE = 'Micaela Motta'
+SOTTOTITOLO = 'Storie, ferite e coraggio dall’altra parte del camice'
+AUTRICE = 'Elsa Faccioli'
 DISCLAIMER = ('Ogni riferimento a fatti e persone realmente esistenti è da considerarsi puramente casuale. '
               'L’autrice declina ogni responsabilità in caso di coincidenze. L’opera è frutto di fantasia.')
 ITALICI = ['Amare Tradire Capire', 'Leucanthemum vulgare', 'Faust',
@@ -37,7 +37,7 @@ def parse():
         if r.startswith('@'):
             para_flush(buf); buf = []
             cmd, _, arg = r[1:].partition(' ')
-            if cmd in ('nota', 'prologo', 'capitolo', 'inserto', 'glossario'):
+            if cmd in ('nota', 'prefazione', 'prologo', 'capitolo', 'inserto', 'glossario'):
                 cur = {'kind': cmd, 'title': arg.strip(), 'blocks': []}
                 if cmd == 'capitolo':
                     n_cap += 1; cur['num'] = n_cap
@@ -61,7 +61,7 @@ def parse():
                 if cmd == 'lista': b['numbered'] = (arg.strip() == 'numerata')
                 if cmd == 'riquadro': b['title'] = arg.strip()
                 cur['blocks'].append(b)
-            elif cmd in ('sezione', 'sottotitolo'):
+            elif cmd in ('sezione', 'sottotitolo', 'firma'):
                 cur['blocks'].append({'t': cmd, 'text': arg.strip()})
             elif cmd == 'stacco':
                 cur['blocks'].append({'t': 'stacco'})
@@ -124,6 +124,8 @@ def blocks_html(s, for_epub=False):
             out.append('<p class="sottotitolo">%s</p>' % inline_html(b['text'])); first = True
         elif t == 'stacco':
             out.append('<p class="stacco">*</p>'); first = True
+        elif t == 'firma':
+            out.append('<p class="firma">%s</p>' % inline_html(b['text'])); first = True
         elif t == 'img':
             src = ('img/' if for_epub else '../img/') + b['file']
             out.append('<figure class="ill" style="width:%.2fin"><img src="%s" alt=""/></figure>' % (b['w'], src) if not for_epub
@@ -139,7 +141,7 @@ def section_html(s, for_epub=False):
         head = '<h1 class="cap-titolo"><span class="cap-num">Capitolo %d</span><span class="cap-nome">%s</span></h1>' % (s['num'], inline_html(s['title']))
     elif k == 'prologo':
         head = '<h1 class="cap-titolo"><span class="cap-num">Prologo</span><span class="cap-nome">“%s”</span></h1>' % inline_html(s['title'])
-    elif k == 'nota':
+    elif k in ('nota', 'prefazione'):
         head = '<h1 class="nota-titolo">%s</h1>' % inline_html(s['title'])
     else:
         head = '<h1 class="ins-titolo">%s</h1>' % inline_html(s['title'])
@@ -157,6 +159,8 @@ def toc_entries(sez):
             ent.append((sec_id(s), 'Capitolo %d – %s' % (s['num'], s['title']), 'cap'))
         elif s['kind'] == 'prologo':
             ent.append((sec_id(s), 'Prologo', 'cap'))
+        elif s['kind'] == 'prefazione':
+            ent.append((sec_id(s), 'Prefazione', 'cap'))
         else:
             ent.append((sec_id(s), s['title'], 'ins' if s['kind'] == 'inserto' else 'cap'))
     return ent
@@ -176,8 +180,12 @@ def build_print(sez):
 <section class="front colophon">
   <p>{TITOLO}<br/>{SOTTOTITOLO}</p>
   <p>© 2026 {AUTRICE}<br/>Tutti i diritti riservati.</p>
-  <p>Nuova edizione ampliata, 2026.</p>
+  <p>Nuova edizione riveduta e ampliata, 2026.</p>
   <p class="disc">{DISCLAIMER}</p>
+</section>
+<section class="front dedica">
+  <p>A mia madre, Elsa,<br/>che mi ha prestato il nome.</p>
+  <p>E a chi continua a curare<br/>anche quando nessuno guarda.</p>
 </section>'''
     body = []
     for s in sez:
@@ -200,7 +208,7 @@ def build_epub_html(sez):
     for s in sez:
         parts.append(section_html(s, for_epub=True))
     doc = f'''<!doctype html><html lang="it"><head><meta charset="utf-8"/><title>{TITOLO}</title></head><body>
-<h1 class="nota-titolo" id="colophon">Colophon</h1><div class="colophon"><p>{TITOLO}<br/>{SOTTOTITOLO}</p><p>© 2026 {AUTRICE}. Tutti i diritti riservati.</p><p>Nuova edizione ampliata, 2026.</p><p class="disc">{DISCLAIMER}</p></div>
+<h1 class="nota-titolo" id="colophon">Colophon</h1><div class="colophon"><p>{TITOLO}<br/>{SOTTOTITOLO}</p><p>© 2026 {AUTRICE}. Tutti i diritti riservati.</p><p>Nuova edizione riveduta e ampliata, 2026.</p><p class="disc">{DISCLAIMER}</p></div>
 {''.join(parts)}</body></html>'''
     p = os.path.join(OUT, 'epub.html')
     open(p, 'w', encoding='utf-8').write(doc)

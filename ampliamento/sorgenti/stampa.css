@@ -10,7 +10,7 @@
   @bottom-center { content: counter(page); font-family: 'EBG', serif; font-size: 9.5pt; color: #333; }
 }
 @page :left  { margin-left: 0.6in; margin-right: 0.8in;
-  @top-center { content: "Micaela Motta"; font-family: 'EBG', serif; font-size: 8.5pt; letter-spacing: 0.12em; text-transform: uppercase; color: #555; } }
+  @top-center { content: "Elsa Faccioli"; font-family: 'EBG', serif; font-size: 8.5pt; letter-spacing: 0.12em; text-transform: uppercase; color: #555; } }
 @page :right { margin-left: 0.8in; margin-right: 0.6in;
   @top-center { content: "La Radioterapista Invisibile"; font-family: 'EBG', serif; font-size: 8.5pt; letter-spacing: 0.12em; text-transform: uppercase; color: #555; } }
 @page :blank { @top-center { content: none; } @bottom-center { content: none; } }
@@ -25,7 +25,11 @@ em { font-style: italic; }
 /* sezioni */
 .sez { break-before: page; }
 .front { page: front; break-before: page; }
-.sez.nota, .sez.prologo, .front.frontespizio, .front.indice { break-before: right; }
+.sez.nota, .sez.prologo, .sez.prefazione, .front.frontespizio, .front.indice, .front.dedica { break-before: right; }
+.sez.prefazione { padding-top: 0.9in; }
+.sez.prefazione .firma { text-align: right; text-indent: 0; font-style: italic; margin-top: 12pt; }
+.dedica { padding-top: 2.4in; }
+.dedica p { text-indent: 0; text-align: center; font-style: italic; margin-bottom: 14pt; }
 .sez.capitolo, .sez.prologo, .sez.inserto, .sez.glossario, .sez.nota { padding-top: 0.9in; }
 .cap-titolo { margin: 0 0 0.45in; text-align: center; font-weight: 400; }
 .cap-num { display: block; font-size: 9.5pt; letter-spacing: 0.22em; text-transform: uppercase; color: #555; margin-bottom: 10pt; }
@@ -74,3 +78,8 @@ figure.ill img { width: 100%; height: auto; display: block; }
 .toc li.ins { padding-left: 1.4em; font-style: italic; }
 .toc a { color: inherit; text-decoration: none; display: flex; }
 .toc a::after { content: target-counter(attr(href), page); margin-left: auto; padding-left: 8pt; font-style: normal; }
+
+/* prologo: la poesia deve stare in una pagina */
+.sez.prologo { padding-top: 0.45in; }
+.sez.prologo .cap-titolo { margin-bottom: 0.3in; }
+.sez.prologo .poesia .strofa { margin-bottom: 7pt; line-height: 1.34; }

@@ -1,3 +1,19 @@
+# Aggiornamento del 1° dicembre 2026: PDF di stampa definitivo
+
+Interno 6 × 9 rigenerato con le decisioni prese in chat dopo il 2 novembre:
+
+- **Titolo:** La Radioterapista Invisibile. **Sottotitolo:** Storie, ferite e coraggio dall'altra parte del camice.
+- **Pseudonimo:** Elsa Faccioli (frontespizio, colophon, testatine delle pagine pari, nota dell'autrice).
+- **Dedica nuova:** "A mia madre, Elsa, che mi ha prestato il nome."
+- **Prefazione nuova (circa 390 parole):** racconta lo pseudonimo con tono diplomatico. Non nomina l'ospedale né la città.
+- **Capitolo recuperato dal Word di Micaela:** "Il giorno prima della primaria" (ora cap. 14). Il testo è suo, ripulito solo nella punteggiatura. I capitoli ora sono 30.
+- **Pagine:** 104. Dorso: carta bianca ≈ 0,234 in, carta crema 0,26 in.
+
+Il Word e l'EPUB in questa cartella sono **ancora quelli del 2 novembre** (firmati Micaela Motta): vanno rigenerati prima di usarli.
+La voce "Z come Zanardi" del glossario è rimasta invariata.
+
+---
+
 # La Radioterapista Invisibile: ampliamento consegnato
 
 *Nota interna per Carlo, da non inviare alla cliente. 2 novembre 2026.*
