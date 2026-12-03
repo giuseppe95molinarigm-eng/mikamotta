@@ -19,7 +19,7 @@ Scoprì solo dopo — troppo tardi per salvarsi — che era un calciatore.
 
 ~ Ancora in attività, in Serie B. Non che a lei importasse.
 
-Importava che rideva senza rumore e ascoltava come chi ha imparato a trattenere il fiato.
+~ Importava che ridesse senza rumore e ascoltasse come chi ha imparato a trattenere il fiato.
 
 Quando le chiese:
 
@@ -70,9 +70,9 @@ La voce della specializzanda era impastata di caffè e curiosità.
 
 Lei non rispose subito. Infilò il badge nel lettore e aspettò che il sistema caricasse.
 
-“È vero” disse, senza voltarsi.
+“È vero”, disse, senza voltarsi.
 
-Il fidanzato faceva l’attaccante in serie B. A volte in panchina, a volte titolare. Sempre abbronzato, sempre sorridente.
+Il fidanzato faceva l’attaccante in Serie B. A volte in panchina, a volte titolare. Sempre abbronzato, sempre sorridente.
 
 + “Mani da portiere, piedi da attaccante”, diceva di sé. “Per questo non mi vuole nessuno a tempo pieno.”
 
@@ -204,7 +204,7 @@ Era lui.
 
 Clara prese in mano il caso. Studiò la TAC con la consueta lentezza ferma. Il tumore centrale era inoperabile, ma c’era una finestra. Poteva non salvarlo, ma regalargli giorni lucidi e senza dolore, sì.
 
-Se accettava di essere curato.
+~ Sempre che accettasse di essere curato.
 
 Lo raggiunse una mattina di pioggia. Lui sedeva alla finestra come in attesa di una condanna.
 
@@ -258,7 +258,7 @@ Quando morì, tre settimane dopo, aveva lasciato a Clara un foglio piegato con c
 
 “Ha saputo curare ciò che non si vede, ma che pesa. Lei non è invisibile. Lei è trasparente. E la trasparenza è il contrario del nulla.”
 
-Clara tornò nel suo ufficio e, per la prima volta in anni, pianse.
+Clara tornò nel suo ufficio e, per la prima volta da anni, pianse.
 
 Poi prese il pennarello, e su quella parete lasciò il disegno della lavagna. Accanto, scrisse solo due parole:
 
@@ -334,7 +334,7 @@ E per qualche ora, era solo la ragazza del mercoledì.
 Che non doveva guarire nessuno.
 
 @capitolo L’ape regina
-Da trent’anni, Antonia si muoveva nei corridoi dell’ospedale come se fossero stati costruiti intorno a lei. Era lì da prima che Clara nascesse, probabilmente. Nessuno ricordava un tempo in cui non ci fosse.
+Da trent’anni, Antonia si muoveva nei corridoi dell’ospedale come se fossero stati costruiti intorno a lei. ~ Era lì da prima che Clara arrivasse, probabilmente da prima che Clara finisse il liceo. Nessuno ricordava un tempo in cui non ci fosse.
 
 Aveva cominciato giovane, con i capelli ricci, gli occhi vispi e un sorriso che, a detta dei più anziani, faceva perdere la testa a medici, tecnici, portantini e persino a qualche primario. Oggi i capelli erano domati da una permanente implacabile, gli occhi si erano affilati e il sorriso si era ridotto a una smorfia costante di sufficienza.
 
@@ -348,9 +348,9 @@ Quando arrivò Clara, nessuno le fece una vera accoglienza. Ma fu Antonia la pri
 
 + Lo aveva detto sul serio. Senza ironia, senza punte. Ed era proprio questo che Antonia non le aveva mai perdonato: quel grazie sincero, detto a chi non se lo meritava. Le persone sincere, Antonia lo sapeva per esperienza, sono le più difficili da prevedere.
 
-Clara non faceva nulla per attirare l’attenzione, e proprio per questo ne riceveva. Pazienti, specializzandi, colleghi – tutti sembravano a loro agio con lei. E, cosa imperdonabile per Antonia, Clara era amata da un uomo solo, ma profondamente.
+~ Clara non faceva nulla per attirare l’attenzione. Eppure, da chi la incrociava davvero, ne riceveva. Pazienti, specializzandi, colleghi – tutti sembravano a loro agio con lei. E, cosa imperdonabile per Antonia, Clara era amata da un uomo solo, ma profondamente.
 
-“Non capisco cosa abbia di speciale,” sbottò un giorno nella stanza del TPS, mentre sorseggiava il suo caffè lunghissimo. “Sta sempre zitta, sembra che galleggi. Eppure… ha sempre qualcuno che la aspetta.”
+“Non capisco cosa abbia di speciale”, sbottò un giorno nella stanza del TPS, mentre sorseggiava il suo caffè lunghissimo. “Sta sempre zitta, sembra che galleggi. Eppure… ha sempre qualcuno che la aspetta.”
 
 Fu in quel momento che Clara entrò per controllare un DVH. Salutò con un sorriso, come sempre, e si sedette al computer senza dire nulla. Ma mentre lavorava, Antonia la guardava. E la odiava un po’.
 
@@ -426,7 +426,7 @@ Il solito valzer delle immagini: ognuna con una musica diversa.
 
 Annuii. Aveva già fatto un ciclo di chemio, poi terapia endocrina. Ora, la regione sovraclaveare sinistra era un punto interrogativo pulsante.
 
-“Può aiutare, sì,” risposi. “Ma dobbiamo capire come e quanto. Se vuole, rivediamo insieme le immagini.”
+“Può aiutare, sì”, risposi. “Ma dobbiamo capire come e quanto. Se vuole, rivediamo insieme le immagini.”
 
 L’uomo si sistemò gli occhiali.
 
@@ -479,7 +479,7 @@ Teneva in mano un taccuino Moleskine e una penna stilografica.
 
 “Scrive a mano?” chiesi, col tono che uso per chi mi racconta di ascoltare ancora i CD.
 
-“Scrivere mi aiuta a pensare,” rispose.
+“Scrivere mi aiuta a pensare”, rispose.
 
 Touché.
 
@@ -523,7 +523,7 @@ Alla fine della mattina, gli consegnai una stampa del DVH.
 
 “Vuole portarla via?”
 
-“Sì, grazie. La uso per confrontarla con una che ho visto al San Eligio. Lì però la dose era 54 in 30.”
+“Sì, grazie. La uso per confrontarla con una che ho visto al Sant’Eligio. Lì però la dose era 54 in 30.”
 
 “E lei che ne pensa?”
 
@@ -531,20 +531,20 @@ Alla fine della mattina, gli consegnai una stampa del DVH.
 
 Mi sfuggì un mezzo sorriso. Era presto per fidarsi, ma Gabriele De Rosa sembrava diverso.
 
-Forse non sarebbe diventato un altro Crudelia.
+~ Forse non sarebbe diventato una copia di Crudelia.
 
 Forse no.
 
 @capitolo L’anziana signora con la scatola di latta
-Alle 10:52 bussò piano.
+~ Il giorno dopo, alle 10:52, bussò piano.
 
 Non come fanno quelli che temono di disturbare, ma come chi ha già imparato che il suo tempo vale meno. Due colpi gentili. Poi attese.
 
-“Avanti,” dissi.
+“Avanti”, dissi.
 
 Entrò una donna minuscola, con un foulard beige a fiori, il vestito in lana leggera nonostante fosse già giugno. La pelle diafana, le mani tremolanti ma dignitose. Sospesa tra l’eleganza e la fragilità. Portava con sé una scatola di latta color carta da zucchero, grande come un panettone basso.
 
-“Buongiorno,” disse. “Sono la signora Benedetta Ratti, ottantasei anni. Mi hanno detto che dovevo venire qui. Per capire cosa fare.”
+“Buongiorno”, disse. “Sono la signora Benedetta Ratti, ottantasei anni. Mi hanno detto che dovevo venire qui. Per capire cosa fare.”
 
 Fece un cenno con la testa verso la scatola.
 
@@ -572,7 +572,7 @@ Lo disse senza vittimismo. Come si dice: “oggi c’è il sole”.
 
 La TAC mostrava un’espansione locale, a ridosso del retto e della parete posteriore della vescica. Nulla a distanza. Ma il quadro locale… non era semplice.
 
-Le spiegai con calma che la chirurgia non era praticabile. Che una radioterapia convenzionale sarebbe lunga e rischiosa. Ma che, in casi selezionati, si poteva valutare una tecnica diversa. Una radioterapia stereotassica in poche sedute, più breve ma ad alta precisione.
+Le spiegai con calma che la chirurgia non era praticabile. Che una radioterapia convenzionale sarebbe stata lunga e rischiosa. Ma che, in casi selezionati, si poteva valutare una tecnica diversa. Una radioterapia stereotassica in poche sedute, più breve ma ad alta precisione.
 
 + Poi presi il suo foglio a quadretti e risposi alle quattro domande, una per una, con calma. Lei annuiva e, accanto a ogni domanda, faceva una piccola croce con la matita, come si spuntano le cose comprate al mercato.
 
@@ -590,11 +590,11 @@ Anche Gabriele De Rosa, seduto in un angolo per imparare, si bloccò con la penn
 
 La spilla era dorata, a forma di margherita. Vecchia ma lucida. Come lei.
 
-“Grazie,” dissi.
+“Grazie”, dissi.
 
 “Ma facciamo che la tengo qui sulla scrivania. Così mi porta fortuna.”
 
-“Va bene,” rispose.
+“Va bene”, rispose.
 
 “Ma se poi mi prende in carico, la tiene.”
 
@@ -612,7 +612,7 @@ Gabriele mi guardò.
 
 “È sempre così la geriatria oncologica?”
 
-“No,” risposi.
+“No”, risposi.
 
 “A volte è anche più complicata. Ma oggi… oggi ha lasciato una margherita.”
 

@@ -77,7 +77,7 @@ def parse():
     return sezioni
 
 # ---------------------------------------------------------------- inline
-NOMI = ['Elsa Faccioli', 'Faccioli', 'Eleonora', 'Gabriele', 'Crudelia', 'Antonia', 'Michele', 'Anderson', 'Pellegrini',
+NOMI = ['Elsa Faccioli', 'verdetto', 'nessuno', 'Antonioni', 'Faccioli', 'Eleonora', 'Gabriele', 'Crudelia', 'Antonia', 'Michele', 'Anderson', 'Pellegrini',
         'Benedetta', 'Antonioni', 'Lorenzo', 'Veronesi', 'Tordiglione', 'Valdagni', 'Regaud', 'Béclère', 'Fletcher', 'Baumann',
         'McDonald', 'Jaffray', 'Nguyen', 'Seregni', 'Lenzi', 'Rosaria', 'Nightingale', 'Joliot-Curie']
 def nosill(t):

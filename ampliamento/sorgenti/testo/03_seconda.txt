@@ -1,5 +1,3 @@
-@parte Di nuovo Clara
-
 @capitolo Gabriele da solo
 Il venerdì mattina Clara non c’era.
 
@@ -37,7 +35,7 @@ Finita la visita, si alzò in piedi per accompagnarla alla porta. Lei si voltò 
 
 “Dottore, lei mi ha ascoltata per davvero.”
 
-“È la prima cosa che ho imparato qui,” rispose.
+“È la prima cosa che ho imparato qui”, rispose.
 
 Passò il resto della mattina a preparare la lettera. La rilesse tre volte, poi la lasciò sulla scrivania di Clara, sotto la spilla a forma di margherita.
 
@@ -61,7 +59,7 @@ Niente emoji. Ma bastava.
 
 + Gabriele rise. Poi aprì la Moleskine e, sotto le due righe del mattino, ne aggiunse una terza.
 
-Perché per la prima volta, si sentì parte del reparto. Non come un ospite. Ma come uno che può restare.
+~ Quel giorno, per la prima volta, si sentì parte del reparto. Non come un ospite. Ma come uno che può restare.
 
 @capitolo Il turno macchine
 + Lunedì, finalmente, il turno macchine toccava a lei. Nessuno se l’era preso col pennarello. Clara ripassò davanti alla bacheca, per sicurezza, e poi si vergognò un po’ di averlo fatto.
@@ -105,7 +103,7 @@ Perché per la prima volta, si sentì parte del reparto. Non come un ospite. Ma 
 
 + Non era superstizione. O forse sì, un pochino.
 
-+ La sera prima era rimasta fino alle otto a preparare la presentazione. Gabriele si era offerto di aiutarla. Aveva scelto le immagini migliori, sistemato le misure, ricontrollato i dati della RM. Poi, mentre lei rileggeva, le aveva chiesto se domani poteva venire anche lui.
++ La sera prima era rimasta fino alle otto a preparare la presentazione. Gabriele si era offerto di aiutarla. Aveva scelto le immagini migliori, sistemato le misure, ricontrollato i dati della RM. Poi, mentre lei rileggeva, le aveva chiesto se il giorno dopo potesse venire anche lui.
 
 + “Per imparare come si presenta un caso?”
 
@@ -192,7 +190,7 @@ Non aveva fame. Non aveva neanche sonno. Aveva solo bisogno di sedersi.
 
 + Nella tasca dei pantaloni aveva un post-it giallo, piegato in due. Sopra c’erano un nome e un numero di telefono: il figlio del signor Ferri. Era stato il signor Ferri a chiederlo, firmando il modulo della delega con la sua grafia storta: “Le cose ditele prima a mio figlio. Lui sa come dirle a me.” Doveva chiamarlo alle tre. Gli esami andavano discussi, e non erano buone notizie. Lei aveva già scritto la frase con cui avrebbe cominciato. L’aveva riscritta quattro volte. Nessuna delle quattro andava bene.
 
-Entrò nella sala d’attesa grande, quella dove ogni giorno le persone cercano aria in apnea. Si accomodò su una delle sedie grigie vicino alla finestra. La luce era fioca, il neon spento. Dalla vetrata si vedeva solo il cielo opaco e la sagoma di un albero, che non sembrava sapere se era ancora primavera o già stanco.
+Entrò nella sala d’attesa grande, quella dove ogni giorno le persone cercano aria in apnea. Si accomodò su una delle sedie grigie vicino alla finestra. La luce era fioca, il neon spento. Dalla vetrata si vedeva solo il cielo opaco e la sagoma di un albero, che non sembrava sapere se fosse ancora estate o già autunno.
 
 Clara aprì il palmo della mano.
 
@@ -248,7 +246,7 @@ Ma lei, per qualche minuto, lo lasciò suonare tutto.
 
 @stacco
 
-+ Alle tre in punto compose il numero. Rispose al primo squillo, come chi tiene il telefono in mano da ore.
++ Alle tre in punto compose il numero. Il figlio del signor Ferri rispose al primo squillo, come chi tiene il telefono in mano da ore.
 
 + “Sono la dottoressa Valli, della radioterapia.”
 
@@ -275,7 +273,7 @@ La ragazza — trentun anni, viso minuto, cicatrice invisibile tra il collo e lo
 
 Indossava un foulard mal annodato e portava una borsa troppo grande per il suo corpo. Gli occhi, lucidi prima ancora di sedersi.
 
-“Sto bene… sì,” disse.
+“Sto bene… sì”, disse.
 
 “Cioè… sono guarita.”
 
@@ -340,7 +338,7 @@ Ma forse… rimettono insieme l’anima.
 @capitolo Le tasche
 + La lavatrice, a casa loro, la faceva lui. Era un accordo mai discusso, nato così, una sera qualunque, come nascono le regole migliori.
 
-+ Prima di caricare, però, svuotava le tasche. Tutte. Lo aveva imparato dopo il disastro della penna stilografica di Clara, che aveva tinto di blu tre magliette della squadra e un accappatoio.
++ Prima di caricare, però, svuotava le tasche. Tutte. Lo aveva imparato dopo il disastro di una penna di Clara, dimenticata in una tasca, che aveva tinto di blu tre magliette della squadra e un accappatoio.
 
 + Quella sera, sul piano della lavatrice, mise in fila quello che aveva trovato nei pantaloni di lei.
 
@@ -419,7 +417,7 @@ Ma forse… rimettono insieme l’anima.
 
 + Sua madre seguì il suo sguardo e annuì, con la soddisfazione di chi ha avuto ragione.
 
-+ “Te l’avevo detto. Me l’ha presa in carico. Quindi la tiene.”
++ “Te l’avevo detto. Mi ha presa in carico. Quindi la tiene.”
 
 + La dottoressa si rialzò. Prima di andare, si voltò di nuovo verso Laura.
 
@@ -470,7 +468,7 @@ Silenzio.
 
 Un silenzio che, se fosse stato un campo magnetico, avrebbe spento anche il TrueBeam.
 
-“Un cosa?!”, esplose Crudelia.
+“Un cosa?!” esplose Crudelia.
 
 Il suo sguardo si fece stretto, le pupille come puntatori laser, il rossetto un’arma. Si alzò, si chinò su di lui, e per un istante — un lunghissimo istante — lo psicologo pensò seriamente che l’avrebbe strangolato con la cintura della borsa Prada.
 
@@ -516,7 +514,7 @@ E lei — la stessa che una volta aveva spintonato un Fisico perché le aveva ch
 
 Clara si era fermata a distanza, protetta da un’ombra di ficus e curiosità professionale.
 
-“Hai portato il quaderno dei sogni?”, chiese Matteo.
+“Hai portato il quaderno dei sogni?” chiese Matteo.
 
 “Ho portato me stessa. Dovrebbe bastare.”
 
@@ -582,7 +580,7 @@ E gli piaceva, a lui, questo.
 
 Più ancora dei pazienti, dei colleghi, della radioterapia stessa: gli piacevano le persone intelligenti che sapevano di esserlo.
 
-Lui si chiamava Lorenzo Antonioni, ma tutti lo chiamavano “il Domatore”.
+~ Era Lorenzo Antonioni, il rampollo delle riunioni del venerdì. Nella stanza del TPS, però, tutti lo chiamavano “il Domatore”.
 
 Forse perché domava le energie – quelle delle macchine, dei pazienti, dei turni – senza mai lasciarsi davvero incastrare.
 

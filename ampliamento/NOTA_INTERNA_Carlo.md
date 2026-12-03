@@ -1,3 +1,33 @@
+# Correzioni dopo la verifica di 2 revisori (3 dicembre 2026)
+
+Questa sezione sostituisce quella qui sotto dove sono in conflitto.
+
+- **Ferrante non esiste più.** Il rampollo del cap. 1 ora è Lorenzo Antonioni, "il Domatore" del cap. 27, quindi il personaggio torna più avanti nel libro.
+- **Cap. 1:** aggiunti "promettente", abiti firmati e lo staff che pende dalle labbra; la battuta "come ha detto che si chiama?" ora compare una volta sola, alla fine.
+- **Capitoli riscritti:**
+  - SENOSALVO e "Martedì senza ginecologia" riscritti per eliminare le cuciture; tolto il sottotitolo interno di SENOSALVO;
+  - in "Crudelia", "Magia nera" e "Minestra riscaldata" sistemati i soggetti ambigui e le ripetizioni.
+- **Contraddizioni risolte:**
+  - figlia Brambilla e scuola;
+  - età di Clara rispetto ad Antonia;
+  - "ne riceveva" contro "non lo riceveva";
+  - "Il giorno dopo, alle 10:52";
+  - l'albero (ora "estate o autunno");
+  - Lenzi ("tarda mattina").
+- **Eleonora:** collocata "qualche anno fa"; tolto "TVB"; sistemati "sei minuti" e la stretta di mano.
+- **Tolto il divisorio "Di nuovo Clara".**
+- **Grammatica:** circa 15 correzioni, tra cui Sant'Eligio, "Mi ha presa in carico", "sarebbe stata" e i congiuntivi del cap. 2. Virgole delle battute uniformate.
+- **Impaginazione:** sillabazioni "verd-etto" e "ness-uno" corrette; i titoli dei capitoli ora vanno a capo in modo bilanciato.
+- **Numeri:** l'interno ha **114 pagine** (l'ultima bianca); il dorso è di 0,2567 in e la copertina misura 12,5067 in. Il file `La_Radioterapista_Invisibile_copertina_6x9_114pp.pdf` sostituisce quelli da 106 e da 116 pagine, che sono stati eliminati.
+- **Non toccati, da proporre alla cliente:**
+  - il registro satirico dei capitoli centrali (14–17, 22, 25, 27), che sono suoi originali;
+  - il nome "Zana" non compare mai nel racconto;
+  - "Chiara L." si confonde con Clara;
+  - il saggio "Sulle spalle dei giganti" potrebbe diventare un'appendice;
+  - i dubbi clinici già segnalati.
+
+---
+
 # Revisione dopo la recensione di Micaela (3 dicembre 2026)
 
 Questa sezione sostituisce le informazioni più vecchie qui sotto dove sono in conflitto.

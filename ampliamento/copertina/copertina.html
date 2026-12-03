@@ -2,11 +2,11 @@
 <style>
 @font-face { font-family:'EBG'; src:url('../sorgenti/build/fonts/ebg-roman.woff2') format('woff2'); font-style:normal; }
 @font-face { font-family:'EBG'; src:url('../sorgenti/build/fonts/ebg-italic.woff2') format('woff2'); font-style:italic; }
-/* KDP 6x9, 106 pagine, carta bianca: dorso 106 x 0,002252 = 0.2387 in; abbondanza 0,125 in */
-:root { --b:0.125in; --sp:0.2612in; --navy:#021424; --ink:#f1e6cf; }
-@page { size: 12.5112in 9.25in; margin:0; }
+/* KDP 6x9, 114 pagine, carta bianca: dorso 114 x 0,002252 = 0.2567 in; abbondanza 0,125 in */
+:root { --b:0.125in; --sp:0.2567in; --navy:#021424; --ink:#f1e6cf; }
+@page { size: 12.5067in 9.25in; margin:0; }
 html,body { margin:0; padding:0; }
-body { width:12.5112in; height:9.25in; position:relative; overflow:hidden; background:var(--navy); font-family:'EBG',serif; color:var(--ink); }
+body { width:12.5067in; height:9.25in; position:relative; overflow:hidden; background:var(--navy); font-family:'EBG',serif; color:var(--ink); }
 .back { position:absolute; left:0; top:0; width:calc(6in + var(--b)); height:9.25in;
   background: radial-gradient(ellipse 75% 70% at 45% 40%, #0a2a45 0%, #041a2e 55%, #010e1b 100%); }
 .spine { position:absolute; left:calc(6in + var(--b)); top:0; width:var(--sp); height:9.25in; background:#010e1b; }
