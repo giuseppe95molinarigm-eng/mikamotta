@@ -8,7 +8,7 @@ const { chromium } = require('playwright');
   await p.waitForFunction(() => window.__pagedDone === true, null, { timeout: 180000 });
   await p.evaluate(() => {
     document.querySelectorAll('.pagedjs_page').forEach(pg => {
-      if (pg.querySelector('h1.cap-titolo, h1.ins-titolo, h1.nota-titolo, .front')) {
+      if (pg.querySelector('h1.cap-titolo, h1.ins-titolo, h1.nota-titolo, h1.parte-titolo, .front')) {
         pg.querySelectorAll('.pagedjs_margin-top .pagedjs_margin-content').forEach(m => m.style.visibility = 'hidden');
         pg.querySelectorAll('.pagedjs_margin-top-center').forEach(m => m.style.visibility = 'hidden');
       }

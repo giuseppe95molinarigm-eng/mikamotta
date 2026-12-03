@@ -17,7 +17,7 @@ E in quel preciso momento si innamorò.
 
 Scoprì solo dopo — troppo tardi per salvarsi — che era un calciatore.
 
-Ancora in attività. Serie B, forse C, non importava.
+~ Ancora in attività, in Serie B. Non che a lei importasse.
 
 Importava che rideva senza rumore e ascoltava come chi ha imparato a trattenere il fiato.
 
@@ -333,29 +333,6 @@ E per qualche ora, era solo la ragazza del mercoledì.
 
 Che non doveva guarire nessuno.
 
-@capitolo Il giorno prima della primaria
-~ La sera prima aveva stirato il camice. Non lo faceva mai.
-
-~ Ma l’indomani c’era il concorso per la direzione dell’Unità. Primaria di Radioterapia. Parole che facevano ancora un po’ paura, anche solo a pensarle.
-
-~ Non l’aveva detto a nessuno. Solo lui lo sapeva, il Calciatore. Quando glielo aveva raccontato, lui aveva risposto: “Tanto per me sei già la capitana.”
-
-~ Quella mattina entrò in reparto come sempre: badge, saluto neutro, sguardo basso. La Crudelia aveva occupato la sala riunioni. La specializzanda si era dimenticata il planning. Il fisico chiedeva un nuovo vincolo di dose, “ma senza complicare troppo”.
-
-Niente era cambiato. Ma lei sì.
-
-~ Aveva smesso di aspettarsi il riconoscimento degli altri. Aveva cominciato a scrivere, di nascosto, ai margini delle schede cliniche, parole che non erano per la cartella ma per sé: dignità, senso, presenza, leggerezza.
-
-~ Alle cinque uscì. Non salutò nessuno. Lui la aspettava in macchina, con due birre e il riscaldamento acceso.
-
-“Domani spacchi tutto.”
-
-Lei rise. “Domani sopravvivo.”
-
-“Va bene anche quello. Ma con stile.”
-
-~ Clara guardò il camice piegato sul sedile posteriore. Sembrava una bandiera. La sua.
-
 @capitolo L’ape regina
 Da trent’anni, Antonia si muoveva nei corridoi dell’ospedale come se fossero stati costruiti intorno a lei. Era lì da prima che Clara nascesse, probabilmente. Nessuno ricordava un tempo in cui non ci fosse.
 
@@ -388,6 +365,8 @@ Clara però non rispondeva. E questo faceva impazzire l’ape regina più di tut
 Ma c’è una verità che le api regine dimenticano: anche nei favi più antichi, a volte nasce un’ape nuova.
 
 Più leggera, meno rumorosa. Invisibile, sì. Ma capace di volare lo stesso.
+
+@parte Invisibile, ma in prima persona
 
 @capitolo La firma di Crudelia
 Il mercoledì mattina si aprì con un referto abbandonato sulla mia scrivania, sotto un raccoglitore arancione, come una lettera dimenticata in un romanzo di Virginia Woolf.

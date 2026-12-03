@@ -338,9 +338,86 @@ Per tutte le infermiere e TSRM che lavorano in Radioterapia.
 
 Perché la luce che usiamo per curare non è solo quella del linac. È anche quella che portano loro, ogni volta che accendono il cuore del reparto.
 
+@capitolo La radioterapista invisibile
+~ C’era una volta, in un ospedale grigio e pieno di eco, una radioterapista che nessuno vedeva davvero.
+
++ Questa, ormai, la conoscete. Ma c’è una storia che in reparto si racconta ancora, a voce bassa, quando arriva qualcuno di nuovo e chiede chi sia quella dottoressa piccola che siede sempre in fondo, vicino alla finestra. È la storia di Eleonora.
+
+~ Eleonora aveva trentanove anni quando arrivò in ambulatorio. Un tumore aggressivo, rarissimo, in un punto impossibile da irradiare senza colpire anche il cuore.
+
++ Entrò in ambulatorio con una cartellina di plastica trasparente, di quelle che si comprano in cartoleria per i compiti dei figli. Dentro c’erano tre pareri di tre ospedali diversi. Li aveva messi in ordine di data, e su ognuno aveva incollato un post-it giallo con scritto sopra una sola parola: “No”.
+
++ Parlava in fretta, come chi ha già spiegato la propria storia troppe volte e ha imparato a tagliare le parti inutili. Insegnava musica alle medie. Aveva un figlio di otto anni che suonava la batteria “malissimo, ma con convinzione”. Aveva smesso di dormire bene da quando le avevano detto la parola “cuore” nella stessa frase della parola “tumore”.
+
+~ “Tutti mi dicono che non si può fare”, disse. “Ma io non voglio morire senza combattere.”
+
++ Clara non rispose subito. Prese i tre pareri, li lesse tutti, fino all’ultima riga. Poi aprì le immagini e le guardò a lungo, con il mento appoggiato sulla mano.
+
++ “Non le dico di sì”, disse alla fine. “Le dico che guardo. Mi dia qualche giorno.”
+
++ “È la prima volta che qualcuno non mi risponde subito”, disse.
+
+Clara la guardò in silenzio. Gli occhi della paziente erano pieni di fame di vita. Clara annuì. Poi scomparve, come sempre.
+
+Per tre giorni e tre notti lavorò sola nella stanza delle pianificazioni. Spostò fasci, scrutò millimetri, ascoltò il suono delle curve isodose come fossero note musicali.
+
++ Il fisico, la prima sera, se ne andò alle otto. “Domani lo guardiamo insieme”, disse dalla porta, già con il casco in mano. Clara annuì senza voltarsi. Nella tabella dei vincoli c’era una riga rossa, ostinata, sempre la stessa: il cuore. Ogni volta che il bersaglio veniva coperto bene, il cuore protestava. Ogni volta che proteggeva il cuore, il bersaglio restava scoperto in un angolo.
+
++ La seconda notte provò a ruotare gli archi di pochi gradi alla volta, come si accorda uno strumento. La terza notte, poco dopo le due, la riga rossa diventò verde. Clara rimase a guardarla per un minuto intero, senza muoversi. Poi salvò il piano tre volte, per scaramanzia.
+
+E alla fine, creò un trattamento che sembrava impossibile: preciso come una lama, gentile come un gesto d’amore.
+
++ Preparò tutto: le immagini, le dosi, i margini, le alternative. Sei minuti, non uno di più, in una sala con le sedie impilabili e un proiettore che ronzava come un frigorifero vecchio. Parlò a voce bassa, con le mani strette sotto il tavolo perché nessuno vedesse che tremavano.
+
+Quando lo portò in collegiale, gli altri risero.
+
+“Chi se ne assume la responsabilità?” “È troppo rischioso.” “Se sbagli di un grado, la bruci.”
+
+“Lo farò io”, disse Clara.
+
++ Non lo disse forte. Lo disse come si dice l’ora a chi la chiede per strada.
+
+Il primario la fissò, come se vedesse il suo volto per la prima volta.
+
+“E tu chi sei?”
+
+Silenzio.
+
+“È Clara Valli”, disse una giovane specializzanda. “È qui da sempre. Solo che… non la vede mai nessuno.”
+
++ Più tardi, in corridoio, la specializzanda la raggiunse. Era rossa in viso. “Scusi, dottoressa. Non volevo metterla in imbarazzo.”
+
++ “Hai detto il mio nome davanti a tutti”, rispose Clara. “È già tantissimo.”
+
+~ Il giorno della prima seduta, Eleonora entrò nel bunker con le scarpe in mano. Prima di stendersi sul lettino si voltò e prese Clara per mano.
+
+“Lei esiste, vero? Non me la sto immaginando?”
+
+Clara sorrise.
+
+“Solo chi guarda davvero, vede.”
+
++ Poi uscì, la porta pesante si chiuse, e Clara restò alla console a guardarla nel monitor: una figura piccola, immobile, sotto una macchina enorme che le girava intorno piano, come un pianeta attento a non disturbare.
+
+La terapia andò avanti. Il tumore si ridusse. Il cuore restò intatto. Eleonora guarì.
+
+~ Un giorno, alla fine del trattamento, la paziente entrò in reparto con una torta. C’era scritto: Grazie, dottoressa Valli TVB. Grazie per esserci, anche quando non si vede.
+
+Clara era già uscita. Nessuno sapeva dove fosse andata.
+
++ Clara lo scoprì la mattina dopo, aprendo il frigorifero della stanza medici. Sul ripiano più alto c’era una fetta di torta avvolta nella pellicola, con un post-it attaccato sopra. La calligrafia era della caposala: “Per la dottoressa che non c’era”.
+
++ Clara la mangiò in piedi, alle sette e cinquanta, davanti alla finestra. Non lo disse a nessuno.
+
+Da quel giorno, qualcuno iniziò a notarla: un collega che la salutava, un paziente che le scriveva una lettera. Qualcosa, piano piano, cambiò.
+
+~ Clara non smise mai di essere discreta. E il reparto, quasi sempre, tornò a non vederla. Ma qualcuno, da quel giorno, sapeva dove cercarla.
+
+Perché anche le anime silenziose, quando curano con grazia e precisione, lasciano scie luminose. E quelle, alla fine, le vede anche chi ha gli occhi chiusi.
+
 @stacco
 
-E mentre la storia della radioterapia continua, fatta di nomi illustri e luci precise, in una stanza qualunque di ospedale, una donna in camice siede accanto a un letto.
+~ E mentre la storia della radioterapia continua, fatta di nomi illustri, di luci precise e di dottoresse che nessuno vede, in una stanza qualunque di ospedale, una donna in camice siede accanto a un letto.
 
 Non ha scoperto alcun isotopo.
 
@@ -416,7 +493,7 @@ T come TPS (Treatment Planning System) | Il mondo parallelo dove vivono i fisici
 +T come TSRM | Tecnici sanitari di radiologia medica. Le mani che ti sistemano sul lettino, gli occhi che ti guardano dal monitor, la voce che ti parla dall’interfono. Senza di loro, la luce resta spenta.
 U come Umanità | Quella che metti quando nessuno ti guarda, nei gesti piccoli, nelle pause rubate tra un paziente e l’altro.
 V come Volume Target (PTV) | Il bersaglio da colpire con millimetrica precisione. Più piccolo è, più ci tremano le mani.
-Z come Zanardi | Non è nel glossario ufficiale, ma ogni radioterapista invisibile ha il suo compagno leggendario che la aspetta a casa, con o senza polpacci da sogno.
+Z come Zana | Non è nel glossario ufficiale, ma ogni radioterapista invisibile ha il suo compagno leggendario che la aspetta a casa, con o senza polpacci da sogno.
 @fine
 
 @immagine ill-005.jpg 2.4

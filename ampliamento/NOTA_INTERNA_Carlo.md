@@ -1,3 +1,28 @@
+# Revisione dopo la recensione di Micaela (3 dicembre 2026)
+
+Questa sezione sostituisce le informazioni più vecchie qui sotto dove sono in conflitto.
+
+**Struttura nuova**
+- **Incipit:** nuovo cap. 1 "Il venerdì delle otto". Riunione di reparto, il dottor Ferrante ("il rampollo del primario", lasciato ambiguo apposta), Crudelia in tailleur e borsa firmata, Clara in fondo nella penombra. Ci sono confluiti i paragrafi "Si chiamava Clara Valli… non faceva rumore" che prima aprivano il capitolo di Eleonora.
+- **Illustrazione:** subito dopo il cap. 1 c'è `ill-006_matita.jpg`, la versione a matita dell'immagine che Micaela aveva proposto per la copertina. La radiografia (`ill-000`) è stata tolta. Le maschere (`ill-003`) restano.
+- **Capitoli prima di Seregni, riscritti:**
+  - "Il camice sbagliato": grammatica sistemata, il falegname ora ha un nome (Ottavio) e la scena è chiara;
+  - "TPS" e "La stanza dei colloqui" uniti in un solo capitolo, con la signora Brambilla e la figlia di 17 anni;
+  - "Magia nera": la signora Gina, le uova, il marito che non entra;
+  - aggiunte a "Martedì senza ginecologia", "La Crudelia" (il passato in comune) e "Minestra riscaldata" (Paolo e la risposta "Ma no").
+- **Tagli e correzioni:**
+  - tolto "Il giorno prima della primaria";
+  - il calciatore ora gioca solo in Serie B;
+  - nel glossario c'è "Z come Zana".
+- **Divisori di parte:** "Invisibile, ma in prima persona" prima di "La firma di Crudelia". Dopo i 4 capitoli in prima persona e la Margherita, il divisorio "Di nuovo Clara" (proposto da noi, si può togliere).
+- **Eleonora:** ora è il cap. 33, subito prima di "Lettera notturna dalla camera 7", che resta la chiusura. L'attacco è riscritto ("Questa, ormai, la conoscete…"). Lo stacco "E mentre la storia della radioterapia continua…" e le maschere sono stati spostati alla fine di Eleonora, così fanno da ponte verso la Lettera.
+
+**Numeri:** 116 pagine (l'ultima è bianca, aggiunta per avere un numero pari), 33 capitoli, circa 10.700 parole nuove. Il dorso è di 0,2612 in e la copertina misura 12,5112 × 9,25 in (`La_Radioterapista_Invisibile_copertina_6x9_116pp.pdf`). Il file da 106 pagine è stato eliminato.
+
+**Fonti:** il tag `@parte` è nuovo in build.py (indice, stampa.css, epub.css).
+
+---
+
 # Copertina definitiva (1° dicembre 2026)
 
 - **Fronte:** usa la grafica completa arrivata dopo, con titolo e autrice già nell'immagine (`copertina/fronte_definitivo_originale.jpg`, 1250 × 2000 px).

@@ -24,3 +24,4 @@ figure.ill img { max-width: 100%; }
 .colophon p { text-indent: 0; text-align: left; font-size: 0.85em; margin-bottom: 0.6em; }
 .disc { font-style: italic; }
 h1 .sep { display: none; }
+h1.parte-titolo { font-style: italic; font-weight: normal; font-size: 1.4em; text-align: center; margin-top: 30%; }

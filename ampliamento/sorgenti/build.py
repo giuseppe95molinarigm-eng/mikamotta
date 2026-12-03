@@ -37,7 +37,7 @@ def parse():
         if r.startswith('@'):
             para_flush(buf); buf = []
             cmd, _, arg = r[1:].partition(' ')
-            if cmd in ('nota', 'prefazione', 'prologo', 'capitolo', 'inserto', 'glossario'):
+            if cmd in ('nota', 'prefazione', 'prologo', 'capitolo', 'inserto', 'glossario', 'parte'):
                 cur = {'kind': cmd, 'title': arg.strip(), 'blocks': []}
                 if cmd == 'capitolo':
                     n_cap += 1; cur['num'] = n_cap
@@ -152,6 +152,8 @@ def section_html(s, for_epub=False):
         head = '<h1 class="cap-titolo"><span class="cap-num">Prologo</span><span class="cap-nome">“%s”</span></h1>' % inline_html(s['title'])
     elif k in ('nota', 'prefazione'):
         head = '<h1 class="nota-titolo">%s</h1>' % inline_html(s['title'])
+    elif k == 'parte':
+        head = '<h1 class="parte-titolo">%s</h1>' % inline_html(s['title'])
     else:
         head = '<h1 class="ins-titolo">%s</h1>' % inline_html(s['title'])
     if for_epub:
@@ -170,6 +172,8 @@ def toc_entries(sez):
             ent.append((sec_id(s), 'Prologo', 'cap'))
         elif s['kind'] == 'prefazione':
             ent.append((sec_id(s), s['title'], 'cap'))
+        elif s['kind'] == 'parte':
+            ent.append((sec_id(s), s['title'], 'parte'))
         else:
             ent.append((sec_id(s), s['title'], 'ins' if s['kind'] == 'inserto' else 'cap'))
     return ent

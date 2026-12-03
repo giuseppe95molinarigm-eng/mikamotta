@@ -41,10 +41,24 @@ non come premio.
 Come nascita.
 @fine
 
-@capitolo La radioterapista invisibile
-C’era una volta, in un ospedale grigio e pieno di eco, una radioterapista che nessuno vedeva davvero.
+@capitolo Il venerdì delle otto
++ La riunione di reparto cominciava alle otto. Cominciava per modo di dire: alle otto c’erano le sedie, il proiettore acceso con la scritta “Nessun segnale” e l’odore del caffè della macchinetta in fondo al corridoio. Le persone arrivavano dopo, a ondate, in un ordine che nessuno aveva mai scritto ma che tutti conoscevano.
 
-Il suo nome era Clara Valli, e tutti dicevano che lavorasse lì da anni. Eppure nessuno ricordava il suo viso, nessuno sapeva se avesse figli, se prendesse il caffè amaro o dolce, se fosse mai andata in ferie.
++ Prima i tecnici, a gruppetti, con le tazze in mano. Poi le infermiere, che si sedevano vicino alla porta perché alle nove avevano già i pazienti in sala d’attesa. Poi gli specializzandi, che cercavano il posto da cui si vedesse lo schermo senza essere visti dal primario.
+
++ Alle otto e un quarto arrivava il dottor Ferrante. Trentaquattro anni, la camicia azzurra sempre stirata, un sorriso che si accendeva un secondo prima di entrare nella stanza. Lo chiamavano “il rampollo del primario”. Nessuno aveva mai chiarito se fosse un modo di dire o qualcosa di più, e nessuno aveva intenzione di chiederlo. Si sapeva soltanto che il primario, quando parlava lui, smetteva di guardare il telefono.
+
++ Alle otto e venti arrivava lei: la dottoressa che tutti, a voce bassa, chiamavano Crudelia. Tailleur scuro, borsa firmata appoggiata sulla sedia accanto, perché nessuno ci si sedesse. Entrava parlando al telefono e chiudeva la telefonata solo quando era sicura che tutti l’avessero sentita.
+
++ Le infermiere si raddrizzavano sulla sedia. I tecnici abbassavano la voce. Uno specializzando si alzò per cederle il posto in prima fila, anche se il suo posto lei ce l’aveva già.
+
++ Il primario arrivò alle otto e mezza, chiese chi presentasse, e la riunione cominciò.
+
++ Per un’ora si parlò di macchine ferme, di liste d’attesa, di un articolo da mandare a una rivista entro la fine del mese. Ferrante presentò i dati di uno studio con la sicurezza di chi li ha già presentati allo specchio. Crudelia lo interruppe più di una volta, con quel tono che faceva sembrare stupida qualunque domanda, sempre per aggiungere qualcosa che cominciava con “Come dicevo io”. Il primario annuiva a tutti e due, alternando, come si segue una partita di tennis.
+
++ Nessuno, in tutta quell’ora, guardò verso l’angolo in fondo, vicino alla finestra, dove la tapparella si era bloccata a metà vent’anni prima e nessuno l’aveva più aggiustata. In quella penombra, con un quaderno sulle ginocchia, c’era una figura piccola. Prendeva appunti. Non chiedeva la parola.
+
+~ Si chiamava Clara Valli, e tutti dicevano che lavorasse lì da anni. Eppure nessuno ricordava il suo viso, nessuno sapeva se avesse figli, se prendesse il caffè amaro o dolce, se fosse mai andata in ferie.
 
 Appariva solo nei referti, negli schemi di trattamento perfetti, nelle parole dei pazienti che sussurravano: “Grazie, dottoressa… come ha detto che si chiama?”
 
@@ -54,126 +68,131 @@ Non cercava l’applauso, e forse per questo non lo riceveva.
 
 Era invisibile non perché nessuno la guardasse, ma perché non faceva rumore.
 
-Poi un giorno arrivò una paziente nuova. Si chiamava Eleonora, e aveva 39 anni. Un tumore aggressivo, rarissimo, in un punto impossibile da irradiare senza colpire anche il cuore.
++ Quella mattina, verso la fine, il primario chiese chi avesse rivisto i piani della settimana. Ci fu un silenzio breve. Ferrante sfogliò i suoi fogli. Crudelia guardò il soffitto, come se la domanda non la riguardasse.
 
-+ Entrò in ambulatorio con una cartellina di plastica trasparente, di quelle che si comprano in cartoleria per i compiti dei figli. Dentro c’erano tre pareri di tre ospedali diversi. Li aveva messi in ordine di data, e su ognuno aveva incollato un post-it giallo con scritto sopra una sola parola: “No”.
++ “Li ho rivisti io”, disse Clara dal fondo.
 
-+ Parlava in fretta, come chi ha già spiegato la propria storia troppe volte e ha imparato a tagliare le parti inutili. Insegnava musica alle medie. Aveva un figlio di otto anni che suonava la batteria “malissimo, ma con convinzione”. Aveva smesso di dormire bene da quando le avevano detto la parola “cuore” nella stessa frase della parola “tumore”.
++ Qualcuno si voltò. Il primario socchiuse gli occhi verso la finestra, per metterla a fuoco controluce.
 
-~ “Tutti mi dicono che non si può fare”, disse. “Ma io non voglio morire senza combattere.”
++ “Ah. Bene. Ci sono problemi?”
 
-+ Clara non rispose subito. Prese i tre pareri, li lesse tutti, fino all’ultima riga. Poi aprì le immagini e le guardò a lungo, con il mento appoggiato sulla mano.
++ “Due. Li ho già sistemati con la fisica.”
 
-+ “Non le dico di sì”, disse alla fine. “Le dico che guardo. Mi dia qualche giorno.”
++ “Bene”, ripeté il primario. E passò al punto successivo.
 
-+ “È la prima volta che qualcuno non mi risponde subito”, disse.
++ Fu Ferrante, alla fine, a tirare le somme. “Allora i piani della settimana sono a posto”, disse, raccogliendo i fogli. “Ottimo lavoro, ragazzi.” Il primario gli batté una mano sulla spalla, uscendo. Crudelia li seguì, già al telefono.
 
-Clara la guardò in silenzio. Gli occhi della paziente erano pieni di fame di vita. Clara annuì. Poi scomparve, come sempre.
++ La sala si svuotò in tre minuti. Restarono le sedie spostate, le tazze vuote sul davanzale, il proiettore che continuava a cercare un segnale.
 
-Per tre giorni e tre notti lavorò sola nella stanza delle pianificazioni. Spostò fasci, scrutò millimetri, ascoltò il suono delle curve isodose come fossero note musicali.
++ Clara raccolse le tazze. Le avrebbe raccolte comunque qualcuno delle pulizie, ma lasciargliele le sembrava ingiusto. Poi chiuse il quaderno. Sulla prima pagina, in alto, c’era scritto a matita, con la sua calligrafia piccola: “Cose fatte”. Sotto, una colonna lunga e ordinata che nessuno avrebbe mai letto.
 
-+ Il fisico, la prima sera, se ne andò alle otto. “Domani lo guardiamo insieme”, disse dalla porta, già con il casco in mano. Clara annuì senza voltarsi. Nella tabella dei vincoli c’era una riga rossa, ostinata, sempre la stessa: il cuore. Ogni volta che il bersaglio veniva coperto bene, il cuore protestava. Ogni volta che proteggeva il cuore, il bersaglio restava scoperto in un angolo.
++ Non era rabbia, quella che sentiva. Era una cosa più sottile e più stanca, che conosce bene chiunque faccia il proprio lavoro con cura in un posto dove la cura non si vede: la sensazione di essere una stanza che gli altri attraversano senza accorgersi di esserci passati.
 
-+ La seconda notte provò a ruotare gli archi di pochi gradi alla volta, come si accorda uno strumento. La terza notte, poco dopo le due, la riga rossa diventò verde. Clara rimase a guardarla per un minuto intero, senza muoversi. Poi salvò il piano tre volte, per scaramanzia.
++ Uscì nel corridoio. Davanti all’ascensore c’era una signora con un cappotto troppo pesante per la stagione e un foglio di prenotazione in mano. Guardava i cartelli senza capirli.
 
-E alla fine, creò un trattamento che sembrava impossibile: preciso come una lama, gentile come un gesto d’amore.
++ “Cerca la radioterapia?”, le chiese Clara.
 
-+ Preparò tutto: le immagini, le dosi, i margini, le alternative. Sei minuti, non uno di più, in una sala con le sedie impilabili e un proiettore che ronzava come un frigorifero vecchio. Parlò a voce bassa, con le mani strette sotto il tavolo perché nessuno vedesse che tremavano.
++ La signora si voltò, sollevata. “Sì. Lei lavora qui?”
 
-Quando lo portò in collegiale, gli altri risero.
++ “Sì.”
 
-“Chi se ne assume la responsabilità?” “È troppo rischioso.” “Se sbagli di un grado, la bruci.”
++ “Meno male. Pensavo di essermi persa. Qui non si vede mai nessuno.”
 
-“Lo farò io”, disse Clara.
++ Clara la accompagnò fino alla sala d’attesa. Le mostrò dove sedersi, dove lasciare il foglio, a chi chiedere se avesse avuto bisogno. La signora la ringraziò tre volte. Alla terza le prese la mano.
 
-+ Non lo disse forte. Lo disse come si dice l’ora a chi la chiede per strada.
++ “Grazie, dottoressa… come ha detto che si chiama?”
 
-Il primario la fissò, come se vedesse il suo volto per la prima volta.
++ Clara glielo disse. La signora lo ripeté a bassa voce, come si ripete un numero di telefono per non dimenticarlo. Lo avrebbe dimenticato prima di sera, e Clara lo sapeva. Ma per qualche secondo, in quel corridoio, qualcuno l’aveva vista.
 
-“E tu chi sei?”
-
-Silenzio.
-
-“È Clara Valli”, disse una giovane specializzanda. “È qui da sempre. Solo che… non la vede mai nessuno.”
-
-+ Più tardi, in corridoio, la specializzanda la raggiunse. Era rossa in viso. “Scusi, dottoressa. Non volevo metterla in imbarazzo.”
-
-+ “Hai detto il mio nome davanti a tutti”, rispose Clara. “È già tantissimo.”
-
-~ Il giorno della prima seduta, Eleonora entrò nel bunker con le scarpe in mano. Prima di stendersi sul lettino si voltò e prese Clara per mano.
-
-“Lei esiste, vero? Non me la sto immaginando?”
-
-Clara sorrise.
-
-“Solo chi guarda davvero, vede.”
-
-+ Poi uscì, la porta pesante si chiuse, e Clara restò alla console a guardarla nel monitor: una figura piccola, immobile, sotto una macchina enorme che le girava intorno piano, come un pianeta attento a non disturbare.
-
-La terapia andò avanti. Il tumore si ridusse. Il cuore restò intatto. Eleonora guarì.
-
-~ Un giorno, alla fine del trattamento, la paziente entrò in reparto con una torta. C’era scritto: Grazie, dottoressa Valli TVB. Grazie per esserci, anche quando non si vede.
-
-Clara era già uscita. Nessuno sapeva dove fosse andata.
-
-+ Clara lo scoprì la mattina dopo, aprendo il frigorifero della stanza medici. Sul ripiano più alto c’era una fetta di torta avvolta nella pellicola, con un post-it attaccato sopra. La calligrafia era della caposala: “Per la dottoressa che non c’era”.
-
-+ Clara la mangiò in piedi, alle sette e cinquanta, davanti alla finestra. Non lo disse a nessuno.
-
-Da quel giorno, qualcuno iniziò a notarla: un collega che la salutava, un paziente che le scriveva una lettera. Qualcosa, piano piano, cambiò.
-
-~ Clara non smise mai di essere discreta. E il reparto, quasi sempre, tornò a non vederla. Ma qualcuno, da quel giorno, sapeva dove cercarla.
-
-Perché anche le anime silenziose, quando curano con grazia e precisione, lasciano scie luminose. E quelle, alla fine, le vede anche chi ha gli occhi chiusi.
+@immagine ill-006_matita.jpg 3.8
 
 @capitolo Il camice sbagliato
-Nessuno si accorse del suo ingresso nella stanza. I tecnici stavano ridendo di qualcosa che non le era stato chiesto, gli infermieri trafficavano cartelle cliniche tra un ambulatorio e l’altro, i medici si erano chiusi nell’ufficio a scrivere referti che nessuno avrebbe letto con attenzione.
+~ Nessuno si accorse del suo ingresso nella stanza. I tecnici ridevano di una battuta che lei non aveva sentito, gli infermieri portavano cartelle cliniche da un ambulatorio all’altro, i medici si erano chiusi in ufficio a scrivere referti.
 
-Lei si era fermata un istante sulla soglia, come se aspettasse il suo nome pronunciato ad alta voce. Ma era solo un gesto antico, istintivo, imparato nei corridoi delle scuole.
+~ Lei si fermò un istante sulla soglia, come se aspettasse di sentir pronunciare il suo nome ad alta voce. Era un gesto antico, istintivo, imparato da bambina nei corridoi della scuola, quando la maestra faceva l’appello e lei temeva sempre che saltasse il suo nome.
 
-“Quel camice ti fa sembrare una specializzanda” disse qualcuno senza voltarsi. Era il camice nuovo, bianco latte, ancora un po’ rigido. Lo aveva scelto di proposito. Non voleva più portare quello vecchio, quello con la toppa sul gomito destro e il nome quasi cancellato sul taschino.
+~ “Quel camice ti fa sembrare una specializzanda”, disse qualcuno, senza voltarsi.
 
-+ Non l’aveva buttato, però. Era rimasto appeso nell’armadietto, dietro la porta, con le tasche ancora piene: una penna senza tappo, un elastico per capelli, il foglietto di un paziente di tanti anni prima con scritto “grazie” in stampatello. Certi camici non si buttano. Si mettono a riposo.
+~ Era il camice nuovo, bianco latte, ancora un po’ rigido. Lo aveva scelto apposta. Non voleva più portare quello vecchio, con la toppa sul gomito destro e il nome quasi cancellato sul taschino.
 
-+ Quel foglietto era la ragione per cui faceva questo lavoro. Glielo aveva dato un falegname di sessant’anni, al secondo anno di specializzazione, quando ancora non sapeva se sarebbe rimasta in radioterapia o se avrebbe cambiato strada. Lui aveva le mani piene di cicatrici e scriveva male, con fatica, premendo forte sulla penna. L’ultimo giorno di trattamento le aveva messo in mano quel pezzo di carta senza dire niente. Sopra c’era solo una parola, in stampatello: GRAZIE. E sotto, più piccolo, con la penna che aveva bucato la carta: “anche per le domande”.
++ Non l’aveva buttato, però. Era rimasto appeso nell’armadietto, con le tasche ancora piene: una penna senza tappo, un elastico per capelli e un foglietto ingiallito. Certi camici non si buttano. Si mettono a riposo.
 
-+ Quella sera Clara aveva deciso che sarebbe rimasta. Non per le macchine, non per la fisica, anche se le piacevano. Per le domande che la gente ha paura di fare.
++ Il foglietto glielo aveva dato un falegname di sessant’anni, quando lei era al secondo anno di specializzazione e non sapeva ancora se sarebbe rimasta in radioterapia. Si chiamava Ottavio. Aveva le mani piene di cicatrici, ognuna con una storia che raccontava volentieri, e un tumore della laringe che gli aveva tolto quasi tutta la voce. Per sei settimane si erano parlati così: lei faceva le domande, lui rispondeva a gesti, oppure scriveva su un blocchetto a quadretti, premendo forte la matita.
 
-+ Il foglietto era ancora lì, nel taschino con il nome sbiadito. Nelle giornate storte, apriva l’armadietto e lo toccava con due dita, senza tirarlo fuori.
++ Un giorno lei gli aveva spiegato perché la pelle del collo gli bruciava, quanto sarebbe durato e che cosa poteva fare per stare meglio. Lui aveva ascoltato tutto, poi aveva scritto sul blocchetto: “Nessuno me l’aveva detto”. E sotto, dopo averci pensato: “Avevo paura di chiedere”.
 
-“Meglio invisibile che prevedibile” pensò. Poi entrò, senza fare rumore, come l’aria condizionata.
++ L’ultimo giorno di trattamento le aveva messo in mano un foglietto, piegato con cura da falegname, con gli angoli precisi. Sopra c’era una sola parola, in stampatello: GRAZIE. E sotto, più piccolo, con la matita che aveva quasi bucato la carta: “anche per le domande”.
 
-@capitolo TPS (Tempo Perso Standard)
-Il sistema di pianificazione era bloccato da venti minuti. Un bug, un aggiornamento non fatto, una linea lenta. Lei aveva smesso di guardare l’orologio.
++ Quella sera, tornando a casa in motorino sotto la pioggia, Clara aveva deciso che sarebbe rimasta. Non per le macchine, anche se le piacevano. Non per la fisica, anche se la capiva. Per le domande che la gente ha paura di fare, e perché ci fosse qualcuno a rispondere prima ancora che le facessero.
 
-“Puoi venire un attimo?” le aveva chiesto il fisico. Un attimo che durava ormai più del turno di uno specializzando stanco.
++ A tanti anni di distanza, il foglietto era ancora nel taschino del camice vecchio. Nelle giornate storte Clara apriva l’armadietto e lo toccava con due dita, senza tirarlo fuori. Le bastava sapere che c’era.
 
-Nel silenzio della stanza schermata, guardava il piano incompleto di una paziente anziana con un tumore recidivante. Aveva fatto quattro linee di chemioterapia, e adesso chiedeva solo che le permettessero di dormire senza dolore.
++ Quella mattina lo toccò. Poi chiuse l’anta, si sistemò il camice nuovo, che le stava un po’ largo sulle spalle, e si guardò nel vetro della porta. Sembrava davvero una specializzanda. Forse era quello il punto: dopo tanti anni, nessuno si aspettava più di trovarla lì.
 
-Lei avrebbe voluto scrivere sul campo dose: “Tenerezza”.
+~ “Meglio invisibile che prevedibile”, pensò. Poi entrò, senza fare rumore, come l’aria condizionata.
+
+@capitolo La stanza dei colloqui
+~ Il sistema di pianificazione, il TPS, che in reparto tutti chiamavano Tempo Perso Standard, era bloccato da venti minuti. Un aggiornamento non fatto, una linea lenta, un messaggio di errore in inglese che nessuno sapeva tradurre davvero. Clara aveva smesso di guardare l’orologio.
+
+~ “Puoi venire un attimo?”, le aveva chiesto il fisico. Un attimo che ormai durava più del turno di uno specializzando stanco.
+
+~ Nel silenzio della stanza schermata, guardava il piano incompleto di una paziente con un tumore recidivato. Si chiamava Rosa Brambilla, aveva sessantotto anni, aveva fatto quattro linee di chemioterapia e adesso chiedeva una cosa sola: dormire, almeno di notte, senza dolore.
+
+~ Clara avrebbe voluto scrivere nel campo della dose: “Tenerezza”.
 
 Ma le tastiere non leggono le metafore.
 
-Digitò invece “45 Gy in 15 fx con SIB”.
+~ Digitò invece: “45 Gy in 15 fx con SIB”.
 
 Un codice. Un’armatura.
 
-@capitolo La stanza dei colloqui
-La porta era leggermente socchiusa. Dentro, una signora con il foulard rosa sedeva rigida accanto a una figlia troppo giovane per quel ruolo.
++ Il colloquio era alle undici. Alle undici meno cinque il piano non era ancora pronto, ma la signora Brambilla era già arrivata.
 
-“Sono solo parole, ma non so come dirle” pensava la radioterapista invisibile mentre sfogliava la cartella.
+~ La porta della stanza dei colloqui era socchiusa. Dentro, una signora con il foulard rosa sedeva rigida accanto a una figlia troppo giovane per quel ruolo.
+
++ La ragazza aveva ancora lo zaino della scuola ai piedi. Teneva sulle ginocchia un quaderno ad anelli, aperto su una pagina piena di domande scritte con la penna verde. Era lei che aveva prenotato, lei che aveva compilato i moduli, lei che aveva telefonato per spostare l’appuntamento in un giorno senza compiti in classe. A diciassette anni, Clara lo capì subito, era diventata la madre di sua madre.
+
+~ “Sono solo parole, ma non so come dirle”, pensò Clara, sfogliando la cartella.
 
 Recidiva. Inoperabile. Trattamento palliativo.
 
-Parole che aveva imparato a dire con compostezza, ma che le si impigliarono ancora da qualche parte tra lo sterno e la gola.
+~ Parole che aveva imparato a dire con compostezza, ma che le si impigliavano ancora da qualche parte tra lo sterno e la gola.
 
-Entrò, sorrise piano. La paziente la guardò e disse:
+~ Entrò e sorrise piano. La paziente la guardò e disse:
 
 “Lei è la dottoressa che non si arrabbia mai?”
 
-Lei sorrise ancora.
+~ Clara sorrise ancora.
 
 “No. Sono quella che ha imparato a sparire al momento giusto.”
+
++ La signora Brambilla rise, e la risata le costò una smorfia di dolore. La figlia le mise una mano sul braccio, con un gesto rapido e già esperto.
+
++ Clara si sedette di fronte a loro, non dietro la scrivania. Spiegò che il tumore era tornato, che un intervento non era possibile, che la radioterapia poteva fare una cosa precisa: togliere il dolore, o almeno ridurlo, nel giro di qualche settimana. Disse “palliativo”, e poi spiegò che cosa voleva dire, perché quella parola, detta da sola, fa più paura di quello che significa.
+
++ La signora ascoltava guardandosi le mani. La figlia scriveva. Ogni tanto alzava gli occhi dal quaderno, controllava la madre e tornava a scrivere.
+
++ Alla fine fu la madre a fare l’unica domanda.
+
++ “Potrò dormire?”
+
++ “È la prima cosa che proveremo a darle. Prima di tutto il resto.”
+
++ La signora annuì. Poi si voltò verso la figlia, le tolse la penna di mano con dolcezza e chiuse il quaderno.
+
++ “Hai sentito? Basta domande, per oggi. Adesso vai a scuola, che hai il compito di latino.”
+
++ La ragazza protestò, poi obbedì. Prese lo zaino, salutò la madre con un bacio sulla fronte e uscì. Clara la raggiunse in corridoio, davanti all’ascensore.
+
++ “Le domande che hai scritto e non hai fatto”, le disse. “Me le lasci?”
+
++ La ragazza la guardò sorpresa. Poi strappò la pagina dal quaderno e gliela diede. Erano undici. L’ultima era scritta più piccola delle altre: “E io, a chi lo dico come sto?”
+
++ Clara piegò il foglio e lo mise nel taschino, accanto al cartellino con il suo nome.
+
++ “A me”, disse. “Quando vuoi. Anche se non riguarda la mamma.”
+
++ Le porte dell’ascensore si chiusero. Nel pomeriggio il sistema ripartì, e il piano della signora Brambilla fu pronto alle sei. Clara lo controllò riga per riga, poi spense il computer e restò un momento al buio, con la mano sul taschino.
 
 @capitolo Il giorno del gruppo SENOSALVO
 Lunedì, ore 9:36.
@@ -240,9 +259,13 @@ Ma quel martedì, lei non c’era.
 
 Aveva preso ferie. Un piccolo gesto di disobbedienza, un regalo a sé stessa.
 
++ Era la prima volta in tre anni che prendeva un giorno di ferie per sé, senza un trasloco, un funerale o una visita da accompagnare. Lo aveva chiesto un mese prima, con il modulo giusto e la firma giusta, e fino alla sera prima aveva avuto la tentazione di ritirarlo.
+
 Aveva spento la sveglia, bevuto il tè con calma, guardato le piante sul balcone che non aveva mai avuto tempo di rinvasare.
 
 ~ Sapeva che la collega di turno avrebbe preso il suo posto al tavolo delle decisioni. Che forse nessuno avrebbe notato la sua assenza.
+
++ Era questo il pensiero che la teneva sveglia più di ogni caso difficile: non che qualcuno sbagliasse al suo posto, ma che nessuno se ne accorgesse. Che la riunione andasse avanti uguale, con una sedia vuota in fondo, e che alla fine qualcuno dicesse “tutto bene, oggi” senza sapere di chi fosse quella sedia.
 
 Ma nel suo telefono, due messaggi aspettavano.
 
@@ -251,6 +274,8 @@ Uno era di una specializzanda: “Posso chiederle consiglio su un caso raro?”
 L’altro di una paziente, senza oggetto, solo: “Dottoressa, lei c’è?”
 
 Lei rispose a entrambi.
+
++ Alla specializzanda scrisse tre righe e il titolo di un articolo. Alla paziente scrisse soltanto: “Ci sono. Ci vediamo giovedì. Se succede qualcosa prima, chiami il reparto e chieda di me”. Poi ci pensò, e aggiunse il suo nome per intero. Clara Valli. Nel caso in reparto non si ricordassero chi fosse.
 
 Poi appoggiò il telefono e sorrise.
 
@@ -268,6 +293,10 @@ Clara non la chiamava proprio.
 Apparteneva a quella categoria di colleghi che riusciva a piegare la realtà col solo uso del tono di voce e dell’agenda Outlook. Sempre piena di impegni vaghi, sempre troppo occupata per fare il giro, ma mai troppo per convocare una riunione urgente su qualcosa che non interessava nessuno ma a cui nessuno osava sottrarsi.
 
 Quando la Crudelia entrava in stanza, l’aria cambiava. Le parole diventavano più corte. Gli sguardi più sfuggenti.
+
++ Eppure c’era stato un tempo in cui si davano del tu senza fatica. Avevano cominciato la specializzazione nello stesso anno, nello stesso ospedale, con lo stesso terrore della prima guardia. La prima notte avevano diviso un pacchetto di cracker e una paura enorme, sedute sul pavimento del corridoio perché le sedie erano tutte rotte. Lei, allora, rideva forte e aveva un cerchietto di velluto blu.
+
++ Poi, un anno dopo l’altro, ognuna aveva scelto la sua strada per sopravvivere. Una aveva imparato a occupare tutto lo spazio. L’altra a non occuparne nessuno. Clara si chiedeva, a volte, quale delle due avesse sbagliato di più.
 
 ~ Quel giorno toccava a lei il planning del “turno macchine”: le visite ai pazienti in trattamento nel bunker, con gli acceleratori lineari. Un turno che lei considerava sacro: i pazienti in trattamento, quelli con le domande vere.
 
@@ -296,19 +325,23 @@ Tornò alla sua postazione.
 Aprì la cartella di un paziente fragile e scrisse: “Oggi viene visto da: CLARA VALLI. Quella invisibile.”
 
 @capitolo Radioterapia e magia nera
++ La signora Gina arrivò con un cestino di vimini coperto da un canovaccio. Lo appoggiò sulla scrivania prima ancora di sedersi.
+
++ “Sono uova. Delle mie galline. Non è per corrompere: è che a mani vuote non si va da nessuna parte.”
+
++ Aveva settantacinque anni, le mani grandi, le unghie corte e scure di terra. Il marito era rimasto fuori, in macchina, nel parcheggio. Non entrava negli ospedali da quando ci era morta sua sorella, e non c’era verso di convincerlo.
+
 “Dottoressa, ma questa radioterapia… non è che poi mi resta dentro?”
 
 La paziente la fissava come se stesse chiedendo un esorcismo.
 
-Era una donna semplice, mani da contadina, occhi da strega buona.
+~ Era una donna semplice, con le mani da contadina e gli occhi da strega buona.
 
-Le avevano detto che la radioterapia “brucia”, “rovina”, “avvelena”.
+~ In paese le avevano detto che la radioterapia “brucia”, “rovina”, “avvelena”. Che è meglio evitarla, “se si può”. Le avevano detto anche che “ti rimane addosso per anni”.
 
-Che è meglio evitarla, “se si può”.
++ Gliel’aveva detto la vicina, che l’aveva sentito dalla cognata, che lavorava in farmacia. In paese le notizie viaggiano così: di bocca in bocca, e a ogni bocca diventano un po’ più spaventose.
 
-Le avevano detto anche che “ti rimane addosso per anni”.
-
-Lei sorrise.
+~ Clara sorrise.
 
 “No, signora. Non è magia nera. È fisica applicata. Precisa. Razionale.”
 
@@ -320,7 +353,7 @@ Perché sapeva che anche il linguaggio medico, a volte, sa essere oscuro.
 
 Allora provò con altro.
 
-“È come un raggio di luce. Invisibile, ma puntato solo dove serve. Quando usciamo dalla stanza, se ne è già andato.”
+“È come un raggio di luce. Invisibile, ma puntato solo dove serve. Quando usciamo dalla stanza, se n’è già andato.”
 
 La donna parve pensarci.
 
@@ -336,11 +369,15 @@ La paziente si alzò. Le prese la mano.
 
 “Lei non parla come gli altri.”
 
-“No” disse lei, con un mezzo sorriso.
+~ “No”, disse Clara, con un mezzo sorriso. “Parlo come una che sa cosa si rischia a credere solo nella scienza.”
 
-“Parlo come una che sa cosa si rischia a credere solo nella scienza.”
++ La signora Gina ci pensò su. Poi sollevò il canovaccio e scelse un uovo, il più grande, guardandolo controluce contro la finestra.
 
-@immagine ill-000.jpg 3.6
++ “Questo è per lei. Gli altri li porto ai ragazzi delle macchine, che sono magri.”
+
++ Più tardi, dalla finestra dell’ambulatorio, Clara la vide attraversare il parcheggio con il cestino vuoto. Il marito scese dalla macchina e le andò incontro. Lei gli disse qualcosa, gesticolando. Lui guardò verso l’ospedale a lungo, con il cappello in mano.
+
++ Il giorno dopo, in sala d’attesa, c’erano tutti e due. Lui si era seduto accanto alla moglie, rigido, e non parlava con nessuno. Ma era entrato.
 
 @capitolo La minestra riscaldata
 Clara aveva ricevuto un messaggio.
@@ -349,17 +386,25 @@ Uno di quelli che non vibrano sul telefono, ma sotto lo sterno.
 
 Era lui. L’ex.
 
++ Si chiamava Paolo. Dieci anni prima l’aveva lasciata con una frase che Clara ricordava parola per parola: “Sei troppo seria. Con te non ci si diverte mai”. Lo aveva detto in macchina, davanti a un semaforo rosso, guardando avanti. Lei era scesa al semaforo dopo, ed era tornata a casa a piedi, sotto un cielo che non pioveva nemmeno, per farle un dispetto.
+
 Vedovo da poco, padre presente e assente al tempo stesso, e con quel dono subdolo di farle tremare i polsi con una sola frase:
 
 “Vorrei rivederti. Solo per parlare.”
 
 Per ventiquattro ore Clara ci girò intorno come un gatto davanti a una porta chiusa. Ogni scusa sembrava falsa. Ogni tentazione sembrava pericolosamente viva. Ma c’era qualcosa che non tornava: un senso di vecchio, di logoro. Come una canzone ascoltata troppe volte in loop.
 
++ Per dieci anni si era chiesta se avesse ragione lui. Se fosse davvero una persona da cui ci si annoia, una stanza dove nessuno ha voglia di restare. Adesso lui scriveva come se niente fosse, come se quella frase non fosse mai stata detta. Come se lei fosse sempre rimasta lì, ad aspettare, nel posto esatto in cui l’aveva lasciata.
+
 Finché, nel dormiveglia della notte prima, sua nonna le apparve in sogno. Era al solito tavolo, con il fazzoletto a fiori e lo sguardo che non ammetteva deviazioni:
 
 “Clara, la minestra riscaldata fa schifo. Lascia perdere.”
 
-Il mattino dopo, Clara si preparò un tè. Mise il camice. Entrò in stanza 7.
+~ Il mattino dopo, Clara si preparò un tè.
+
++ Prima di uscire prese il telefono e scrisse: “Mi dispiace per tua moglie. Davvero. Ma no”. Lo rilesse una volta sola. Poi lo mandò, e mise il telefono nella borsa, sotto il portafoglio, dove non si sentiva vibrare.
+
+~ In reparto mise il camice ed entrò in stanza 7.
 
 E quando il collega di radiologia parlò di “ripresa parziale della malattia”, le sfuggì un sorriso amaro: anche in amore, certe recidive andrebbero trattate prima che invadano l’osso.
 
