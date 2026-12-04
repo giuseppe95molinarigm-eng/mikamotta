@@ -1,3 +1,9 @@
+# Zana (4 dicembre 2026)
+
+La voce del glossario ora è "Z come Zana – mio marito, il Calciatore", come ha chiesto Micaela. Nel racconto il calciatore resta senza nome. Le pagine sono sempre 114 e la copertina non cambia.
+
+---
+
 # Correzioni dopo la verifica di 2 revisori (3 dicembre 2026)
 
 Questa sezione sostituisce quella qui sotto dove sono in conflitto.
